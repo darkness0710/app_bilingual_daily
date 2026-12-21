@@ -1,0 +1,53 @@
+{
+  "_note": "Nguồn duy nhất cho lịch học. Ngày nào cũng học song song EN + JA: cùng chủ đề (theme), trọng tâm riêng (en / ja). App (tab Giáo trình) và prompts/tao-bai.md đều đọc file này. Sửa ở đây là đủ.",
+  "week": [
+    { "day": "Chủ nhật", "theme": "Ôn tập tuần + đề mini", "en": "Lỗi trong error-notebook; viết dài 250–300 từ; Part 7 nhiều đoạn", "ja": "Lỗi trong error-notebook; viết dài 500–600字; 読解 論説文" },
+    { "day": "Thứ 2", "theme": "Standup & báo cáo tiến độ", "en": "TOEIC Part 3 (họp); Part 5 thì & từ loại", "ja": "朝会・進捗報告・報連相; 謙譲語; 文法 N1 nhóm thời điểm/điều kiện" },
+    { "day": "Thứ 3", "theme": "Code review & góp ý", "en": "Văn phong lịch sự khi góp ý; Part 5 giới từ & liên từ", "ja": "クッション言葉・依頼表現; 語彙 漢語 IT" },
+    { "day": "Thứ 4", "theme": "Xác nhận spec, hỏi đáp & ước lượng", "en": "Hỏi lại/xin xác nhận; Part 6 điền câu", "ja": "仕様確認・質問・見積もり; 文法 N1 nhóm nhượng bộ/nguyên nhân" },
+    { "day": "Thứ 5", "theme": "Sự cố & postmortem", "en": "TOEIC Part 4 + Part 7 hai đoạn có bấm giờ", "ja": "障害報告・再発防止策; 読解 論説文 ngắn" },
+    { "day": "Thứ 6", "theme": "Email khách hàng & xin lỗi", "en": "Part 7 email; Part 5 bị động & mệnh đề quan hệ", "ja": "お詫びメール; 尊敬語・謙譲語 trong email" },
+    { "day": "Thứ 7", "theme": "Họp với khách & thương lượng", "en": "Part 3 hội thoại 3 người; thành ngữ công sở", "ja": "会議・交渉の表現; 聴解 統合理解" }
+  ],
+  "steps": [
+    { "id": "srs", "name": "Ôn từ", "min": 5,
+      "en": "Thẻ song ngữ EN·JA·VI đến hạn hôm nay. Nói thành tiếng trước khi lật thẻ.",
+      "ja": "Thẻ song ngữ EN·JA·VI đến hạn hôm nay. Nói thành tiếng trước khi lật thẻ.",
+      "goal": "Nhớ chủ động: nhìn một ngôn ngữ → nói được hai ngôn ngữ còn lại." },
+    { "id": "drill", "name": "Luyện đề", "min": 10, "min30": 5,
+      "en": "6 câu TOEIC Part 5 (ngữ pháp, từ vựng). Mục tiêu ≤ 20 giây/câu.",
+      "ja": "6 câu 文法・語彙 kiểu JLPT N1. Mục tiêu ≤ 40 giây/câu.",
+      "goal": "Phản xạ ngữ pháp/từ vựng theo đúng format đề thi." },
+    { "id": "listen", "name": "Nghe", "min": 10,
+      "en": "Nghe 1 lần không script → 3 câu hỏi → chép chính tả 3 câu → nghe lại có script.",
+      "ja": "Nghe 1 lần không script → 3 câu hỏi → chép chính tả 3 câu → nghe lại có script.",
+      "goal": "Bắt ý chính và chi tiết số/ngày/việc cần làm ngay lần nghe đầu." },
+    { "id": "read", "name": "Đọc", "min": 10,
+      "en": "Email/báo cáo/spec, có ngày 2 đoạn liên kết. Bấm giờ, ~1 phút/câu.",
+      "ja": "報告書/仕様書/議事録, có ngày 論説文. Bấm giờ.",
+      "goal": "Đọc lướt tìm ý, đọc kỹ đúng chỗ được hỏi." },
+    { "id": "speak", "name": "Nói", "min": 10,
+      "en": "Shadowing 3 câu × 3 lần → nói 60 giây có ghi âm → gõ lại ý đã nói.",
+      "ja": "シャドーイング 3 câu × 3 lần → nói 60 giây có ghi âm (dùng 敬語) → gõ lại ý đã nói.",
+      "goal": "Nói liền mạch 60 giây, đúng cấu trúc, không dịch trong đầu." },
+    { "id": "write", "name": "Viết", "min": 10,
+      "en": "Email/báo cáo 120–150 từ. Lưu xong nói với Claude Code: \"chấm bài hôm nay\".",
+      "ja": "ビジネスメール 250–350字. Lưu xong nói với Claude Code: 「chấm bài hôm nay」.",
+      "goal": "Viết đúng format công việc; đọc bản sửa và viết lại câu sai." },
+    { "id": "bi", "name": "Dịch chéo", "min": 5,
+      "en": "3 câu EN → JA.",
+      "ja": "3 câu JA → EN.",
+      "goal": "Diễn đạt cùng một ý ở cả hai ngôn ngữ." }
+  ],
+  "modes": {
+    "60": { "label": "1 ngôn ngữ 60'", "steps": ["srs", "drill", "listen", "read", "speak", "write", "bi"] },
+    "30": { "label": "Song song 30'+30'", "note": "Mỗi ngày học EN 30' rồi JA 30', cùng chủ đề. Hai ngôn ngữ chia kỹ năng ngược nhau (Đọc+Nói / Nghe+Viết), đổi mỗi ngày",
+            "odd": ["srs", "drill", "read", "speak"], "even": ["srs", "drill", "listen", "write"] }
+  },
+  "roadmap": [
+    { "w": "Ngày 0", "t": "Kiểm tra đầu vào", "en": "Đề 20 câu / 20 phút (Part 5, 6, 7)", "ja": "Đề 20 câu / 25 phút (語彙, 文法, 読解)" },
+    { "w": "Ngày 1–30", "t": "Thói quen + đầu ra", "en": "Mỗi ngày Luyện đề + Nói/Viết; ngoài app nghe podcast 20′", "ja": "敬語 trong báo cáo/email; 文法 N1 mỗi ngày; ngoài app nghe NHK 20′" },
+    { "w": "Ngày 30", "t": "Kiểm tra lại", "en": "Đề song song cùng format → so sánh theo kỹ năng", "ja": "Đề song song cùng format → so sánh theo kỹ năng" },
+    { "w": "Tháng 2–3", "t": "Tăng độ khó", "en": "Part 7 ba đoạn, nói 90 giây, TOEIC SW đầy đủ", "ja": "論説文 dài, 聴解 tốc độ thật, đề N1 mini hằng tuần" }
+  ]
+}

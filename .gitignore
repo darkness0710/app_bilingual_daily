@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Ghi âm bài nói (nặng, chỉ dùng local)
+data/lessons/**/submissions/*.webm
+
+# Cấu hình cá nhân của Claude Code
+.claude/settings.local.json
+
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,17 @@
+[
+ {"en":"mitigate","ipa":"/ˈmɪtɪɡeɪt/","ja":"軽減する","ja_read":"けいげんする","vi":"giảm thiểu (rủi ro, ảnh hưởng)","ex_en":"We rolled back the release to mitigate the impact.","ex_ja":"影響を軽減するため、リリースを切り戻しました。"},
+ {"en":"root cause","ipa":"/ˌruːt ˈkɔːz/","ja":"根本原因","ja_read":"こんぽんげんいん","vi":"nguyên nhân gốc","ex_en":"We haven't identified the root cause yet.","ex_ja":"根本原因はまだ特定できていません。"},
+ {"en":"roll back","ipa":"/ˌroʊl ˈbæk/","ja":"切り戻す","ja_read":"きりもどす","vi":"khôi phục về bản trước","ex_en":"The on-call engineer rolled back the deployment.","ex_ja":"当番のエンジニアがデプロイを切り戻しました。"},
+ {"en":"escalate","ipa":"/ˈeskəleɪt/","ja":"エスカレーションする","ja_read":"えすかれーしょんする","vi":"chuyển vấn đề lên cấp cao hơn","ex_en":"Please escalate the issue if it isn't resolved by noon.","ex_ja":"正午までに解決しない場合は、エスカレーションしてください。"},
+ {"en":"tentative","ipa":"/ˈtentətɪv/","ja":"暫定的な","ja_read":"ざんていてきな","vi":"tạm thời, chưa chốt","ex_en":"This is a tentative schedule.","ex_ja":"こちらは暫定的なスケジュールです。"},
+ {"en":"on track","ipa":"/ɑːn ˈtræk/","ja":"予定通り","ja_read":"よていどおり","vi":"đúng tiến độ","ex_en":"We're on track to ship by Friday.","ex_ja":"金曜日のリリースに向けて予定通り進んでいます。"},
+ {"en":"outage","ipa":"/ˈaʊtɪdʒ/","ja":"障害","ja_read":"しょうがい","vi":"sự cố (hệ thống ngừng hoạt động)","ex_en":"There was an outage last night.","ex_ja":"昨夜、障害が発生しました。"},
+ {"en":"restore / recover","ipa":"/rɪˈstɔːr/ · /rɪˈkʌvər/","ja":"復旧する","ja_read":"ふっきゅうする","vi":"khôi phục (dịch vụ)","ex_en":"The service was restored in 40 minutes.","ex_ja":"サービスは40分で復旧しました。"},
+ {"en":"prevent recurrence","ipa":"/prɪˈvent rɪˈkɜːrəns/","ja":"再発防止","ja_read":"さいはつぼうし","vi":"phòng ngừa tái diễn","ex_en":"We'll take steps to prevent recurrence.","ex_ja":"再発防止策を講じます。"},
+ {"en":"threshold","ipa":"/ˈθreʃhoʊld/","ja":"閾値","ja_read":"しきいち","vi":"ngưỡng","ex_en":"We lowered the alert threshold.","ex_ja":"アラートの閾値を引き下げました。"},
+ {"en":"estimate","ipa":"/ˈestɪmət/ (n)","ja":"見積もり","ja_read":"みつもり","vi":"ước lượng, báo giá","ex_en":"Could you give me an estimate for this task?","ex_ja":"このタスクの見積もりをいただけますか。"},
+ {"en":"approval","ipa":"/əˈpruːvl/","ja":"承認","ja_read":"しょうにん","vi":"sự phê duyệt","ex_en":"This change requires manager approval.","ex_ja":"この変更には上長の承認が必要です。"},
+ {"en":"in accordance with","ipa":"/ɪn əˈkɔːrdns wɪð/","ja":"〜に従って","ja_read":"〜にしたがって","vi":"theo đúng, tuân theo","ex_en":"We handle user data in accordance with the policy.","ex_ja":"ポリシーに従ってユーザーデータを取り扱います。"},
+ {"en":"address (an issue)","ipa":"/əˈdres/","ja":"対応する","ja_read":"たいおうする","vi":"xử lý, giải quyết (vấn đề)","ex_en":"I'll address the review comments today.","ex_ja":"本日レビューコメントに対応します。"},
+ {"en":"Sorry to bother you, but…","ipa":"/ˈsɑːri tə ˈbɑːðər ju bʌt/","ja":"恐れ入りますが","ja_read":"おそれいりますが","vi":"xin lỗi đã làm phiền, nhưng…","ex_en":"Sorry to bother you, but could you check this?","ex_ja":"恐れ入りますが、ご確認いただけますか。"}
+]

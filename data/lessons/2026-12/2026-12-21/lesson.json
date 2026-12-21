@@ -1,0 +1,714 @@
+{
+ "date": "2026-12-21",
+ "lessons": {
+  "en": {
+   "theme": "Daily standup & progress report",
+   "listening": {
+    "script": "Good morning, everyone. Before we start the standup, a quick update on the mobile release. We were planning to submit the app to the store this Friday, but yesterday afternoon the QA team found two critical bugs in the new checkout flow. Mai is already working on the first one, and she expects to have a fix ready for review by noon today. The second bug is related to the payment API, so we'll need input from the backend team. I've scheduled a short call with them at two o'clock. If both fixes are merged by Wednesday, we can still hit the Friday deadline. Otherwise, we'll move the submission to next Monday. Please keep your updates short today, and flag any blockers right away.",
+    "script_tr": "皆さん、おはようございます。朝会を始める前に、モバイル版リリースについて簡単に共有します。今週金曜日にストアへアプリを申請する予定でしたが、昨日の午後、QAチームが新しい決済フローで重大なバグを2件見つけました。1件目はすでにマイさんが対応中で、本日正午までにレビュー可能な修正を用意できる見込みです。2件目は決済APIに関するもので、バックエンドチームの協力が必要です。2時に短い打ち合わせを設定しました。水曜日までに両方の修正がマージされれば、金曜日の締め切りに間に合います。間に合わない場合は、申請を来週月曜日に延期します。今日は報告を手短にお願いします。ブロッカーがあればすぐに共有してください。",
+    "dictation": [
+     "Mai is already working on the first one.",
+     "The second bug is related to the payment API.",
+     "If both fixes are merged by Wednesday, we can still hit the Friday deadline."
+    ],
+    "questions": [
+     {
+      "q": "What is the talk mainly about?",
+      "q_tr": "話の主なテーマは何ですか。",
+      "o": [
+       "A new hiring plan",
+       "A risk to a release schedule",
+       "A change in office hours",
+       "A customer complaint"
+      ],
+      "o_tr": [
+       "新しい採用計画",
+       "リリース日程へのリスク",
+       "勤務時間の変更",
+       "顧客からの苦情"
+      ],
+      "a": 1,
+      "explain": "Toàn bài xoay quanh việc 2 bug có thể làm dời ngày submit app thứ Sáu."
+     },
+     {
+      "q": "What will happen at two o'clock?",
+      "q_tr": "2時に何がありますか。",
+      "o": [
+       "The app will be submitted",
+       "QA will retest the checkout flow",
+       "Mai will present her fix",
+       "There will be a call with the backend team"
+      ],
+      "o_tr": [
+       "アプリが申請される",
+       "QAが決済フローを再テストする",
+       "マイさんが修正を発表する",
+       "バックエンドチームとの打ち合わせがある"
+      ],
+      "a": 3,
+      "explain": "\"I've scheduled a short call with them at two o'clock\" — them = backend team."
+     },
+     {
+      "q": "What will happen if the fixes are not merged by Wednesday?",
+      "q_tr": "水曜日までに修正がマージされなかった場合、どうなりますか。",
+      "o": [
+       "The submission will be moved to next Monday",
+       "The team will work over the weekend",
+       "The bugs will be fixed after release",
+       "A new QA engineer will be hired"
+      ],
+      "o_tr": [
+       "申請が来週月曜日に延期される",
+       "チームが週末に作業する",
+       "リリース後にバグを修正する",
+       "QAエンジニアを新たに採用する"
+      ],
+      "a": 0,
+      "explain": "\"Otherwise, we'll move the submission to next Monday.\" — otherwise = nếu không."
+     }
+    ]
+   },
+   "reading": {
+    "passages": [
+     {
+      "title": "Weekly progress report — Project Atlas (Week 51)",
+      "title_tr": "週次進捗報告 — Project Atlas（第51週）",
+      "text": "Hi Ken,\n\nHere is this week's update on Project Atlas.\n\nCompleted\n- The search API was migrated to the new cluster. Average response time dropped from 320 ms to 140 ms.\n- 85% of the unit tests for the billing module are now automated, up from 60% last week.\n\nIn progress\n- The admin dashboard redesign is about 70% complete. We are slightly behind schedule because two of the requested charts require data that is not yet available from the analytics team.\n\nRisks and blockers\n- Our staging server will be unavailable from December 24 to 26 for scheduled maintenance. Any testing that depends on staging will need to be completed before then.\n- The analytics team has not confirmed when the new data endpoints will be ready. If they are not available by January 8, we propose releasing the dashboard without the two charts and adding them in a follow-up release.\n\nNext week\n- Finish the remaining dashboard screens.\n- Start load testing for the search API.\n\nCould you let me know by Wednesday whether the proposed phased release is acceptable? I'd be happy to set up a short call if you would like to discuss it.\n\nBest regards,\nLinh",
+      "text_tr": "ケンさん\n\n今週のProject Atlasの進捗をご報告します。\n\n完了\n・検索APIを新しいクラスターへ移行しました。平均応答時間は320msから140msに短縮されました。\n・課金モジュールのユニットテストの自動化率が、先週の60％から85％に上がりました。\n\n進行中\n・管理ダッシュボードのリデザインは約70％完了しています。依頼されたグラフのうち2つに、分析チームからまだ提供されていないデータが必要なため、スケジュールがやや遅れています。\n\nリスク・ブロッカー\n・12月24日から26日まで、定期メンテナンスのためステージングサーバーが利用できません。ステージングに依存するテストは、それまでに完了させる必要があります。\n・新しいデータエンドポイントの完成時期について、分析チームからまだ確定の連絡がありません。1月8日までに利用できない場合は、該当の2つのグラフを除いてダッシュボードをリリースし、後続のリリースで追加することを提案します。\n\n来週の予定\n・残りのダッシュボード画面を完成させる。\n・検索APIの負荷テストを開始する。\n\n提案した段階的リリースで問題ないか、水曜日までにご連絡いただけますか。ご相談が必要でしたら、短い打ち合わせを設定いたします。\n\nよろしくお願いいたします。\nリン"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Why is the dashboard redesign behind schedule?",
+      "q_tr": "ダッシュボードのリデザインが遅れているのはなぜですか。",
+      "o": [
+       "The staging server is under maintenance",
+       "It is waiting on data from another team",
+       "Several unit tests are failing",
+       "The designer has left the company"
+      ],
+      "o_tr": [
+       "ステージングサーバーがメンテナンス中だから",
+       "他チームからのデータを待っているから",
+       "ユニットテストがいくつか失敗しているから",
+       "デザイナーが退職したから"
+      ],
+      "a": 1,
+      "explain": "\"…require data that is not yet available from the analytics team.\""
+     },
+     {
+      "q": "By how much did the search API's average response time improve?",
+      "q_tr": "検索APIの平均応答時間はどれだけ改善しましたか。",
+      "o": [
+       "140 ms",
+       "180 ms",
+       "320 ms",
+       "60 percent"
+      ],
+      "o_tr": [
+       "140ms",
+       "180ms",
+       "320ms",
+       "60％"
+      ],
+      "a": 1,
+      "explain": "Câu suy luận kiểu TOEIC: 320 − 140 = 180 ms. Đáp án 140 và 320 là bẫy số có trong bài."
+     },
+     {
+      "q": "What does Linh ask Ken to do?",
+      "q_tr": "リンさんはケンさんに何を依頼していますか。",
+      "o": [
+       "Approve a phased release",
+       "Join the load testing",
+       "Extend the project deadline",
+       "Contact the analytics team"
+      ],
+      "o_tr": [
+       "段階的リリースを承認する",
+       "負荷テストに参加する",
+       "プロジェクトの締め切りを延ばす",
+       "分析チームに連絡する"
+      ],
+      "a": 0,
+      "explain": "\"Could you let me know by Wednesday whether the proposed phased release is acceptable?\""
+     },
+     {
+      "q": "According to the email, what must be done before December 24?",
+      "q_tr": "メールによると、12月24日より前に何をしなければなりませんか。",
+      "o": [
+       "Release the dashboard",
+       "Migrate the search API",
+       "Confirm the data endpoints",
+       "Complete testing that relies on staging"
+      ],
+      "o_tr": [
+       "ダッシュボードをリリースする",
+       "検索APIを移行する",
+       "データエンドポイントを確定する",
+       "ステージングに依存するテストを完了する"
+      ],
+      "a": 3,
+      "explain": "Staging nghỉ 24–26/12 nên \"testing that depends on staging will need to be completed before then\"."
+     }
+    ]
+   },
+   "speaking": {
+    "shadow": [
+     {
+      "t": "Yesterday I finished the API integration and opened a pull request.",
+      "tr": "昨日はAPI連携を完了し、プルリクエストを作成しました。"
+     },
+     {
+      "t": "Today I'm going to address the review comments and start on the unit tests.",
+      "tr": "今日はレビューコメントに対応し、ユニットテストに着手する予定です。"
+     },
+     {
+      "t": "I'm blocked on the staging environment, so I may need some help from the infra team.",
+      "tr": "ステージング環境の件でブロックされているので、インフラチームの協力が必要になるかもしれません。"
+     }
+    ],
+    "prompt": "Daily standup 60 giây bằng công việc THẬT của bạn: Yesterday / Today / Blockers. Thêm 1 câu đánh giá tiến độ (on track / slightly behind schedule because…).",
+    "template": "Yesterday I… / Today I'm going to… / One blocker is… so I may need help from… / Overall, we're on track / slightly behind because…",
+    "rubric": [
+     "Đủ 3 phần: Yesterday / Today / Blockers",
+     "Thì đúng: quá khứ đơn cho hôm qua, be going to cho hôm nay",
+     "Có câu đánh giá tiến độ (on track / behind schedule)",
+     "Nói liền mạch, không ngập ngừng quá 3 giây",
+     "Phát âm rõ: schedule, integration, environment"
+    ]
+   },
+   "writing": {
+    "prompt": "Viết weekly progress report email (120–150 từ) gửi PM của bạn, dùng dự án thật hoặc giả định: Completed / In progress / Risks / 1 việc cần PM quyết định trước thứ Tư.",
+    "min": 120,
+    "max": 150,
+    "unit": "words",
+    "checklist": [
+     "Có lời chào + câu mở đầu nêu mục đích",
+     "Chia mục rõ: Completed / In progress / Risks",
+     "Có số liệu cụ thể (%, ngày, ms…)",
+     "Nêu rủi ro kèm phương án (If…, we propose…)",
+     "Có yêu cầu quyết định + hạn chót",
+     "Kết thư lịch sự (Best regards…)"
+    ]
+   },
+   "bilingual": {
+    "dir": "EN → JA",
+    "items": [
+     {
+      "src": "We're slightly behind schedule because we're waiting on data from another team.",
+      "ref": "他チームからのデータ待ちのため、スケジュールがやや遅れています。"
+     },
+     {
+      "src": "If the fixes are merged by Wednesday, we can still hit the Friday deadline.",
+      "ref": "水曜日までに修正がマージされれば、金曜日の締め切りにはまだ間に合います。"
+     },
+     {
+      "src": "Could you let me know by Wednesday whether this plan is acceptable?",
+      "ref": "この計画で問題ないか、水曜日までにご連絡いただけますか。"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "en": "behind schedule",
+     "ipa": "/bɪˈhaɪnd ˈskedʒuːl/",
+     "ja": "予定より遅れている",
+     "ja_read": "よていよりおくれている",
+     "vi": "chậm tiến độ",
+     "ex_en": "We are slightly behind schedule.",
+     "ex_ja": "スケジュールがやや遅れています。"
+    },
+    {
+     "en": "hit the deadline",
+     "ipa": "/hɪt ðə ˈdedlaɪn/",
+     "ja": "締め切りに間に合う",
+     "ja_read": "しめきりにまにあう",
+     "vi": "kịp hạn chót",
+     "ex_en": "We can still hit the Friday deadline.",
+     "ex_ja": "金曜日の締め切りにはまだ間に合います。"
+    },
+    {
+     "en": "flag (an issue)",
+     "ipa": "/flæɡ/",
+     "ja": "（問題を）共有する・指摘する",
+     "ja_read": "きょうゆうする・してきする",
+     "vi": "báo/nêu ra (vấn đề)",
+     "ex_en": "Please flag any blockers right away.",
+     "ex_ja": "ブロッカーがあればすぐに共有してください。"
+    },
+    {
+     "en": "blocker",
+     "ipa": "/ˈblɑːkər/",
+     "ja": "ブロッカー・阻害要因",
+     "ja_read": "ぶろっかー・そがいよういん",
+     "vi": "vấn đề đang chặn tiến độ",
+     "ex_en": "One blocker is the staging environment.",
+     "ex_ja": "阻害要因の一つはステージング環境です。"
+    },
+    {
+     "en": "phased release",
+     "ipa": "/feɪzd rɪˈliːs/",
+     "ja": "段階的リリース",
+     "ja_read": "だんかいてきりりーす",
+     "vi": "phát hành theo từng giai đoạn",
+     "ex_en": "Is the proposed phased release acceptable?",
+     "ex_ja": "提案した段階的リリースで問題ないでしょうか。"
+    },
+    {
+     "en": "follow-up release",
+     "ipa": "/ˈfɑːloʊ ʌp rɪˈliːs/",
+     "ja": "後続のリリース",
+     "ja_read": "こうぞくのりりーす",
+     "vi": "bản phát hành bổ sung sau",
+     "ex_en": "We'll add the charts in a follow-up release.",
+     "ex_ja": "グラフは後続のリリースで追加します。"
+    },
+    {
+     "en": "up from …",
+     "ipa": "/ʌp frəm/",
+     "ja": "〜から上昇",
+     "ja_read": "〜からじょうしょう",
+     "vi": "tăng lên từ (mức cũ)",
+     "ex_en": "Coverage is 85%, up from 60% last week.",
+     "ex_ja": "カバレッジは先週の60％から85％に上昇しました。"
+    }
+   ],
+   "drill": {
+    "title": "TOEIC Part 5 — chủ đề tiến độ dự án",
+    "items": [
+     {
+      "q": "Mai expects to have the fix ready for review ------- noon today.",
+      "o": [
+       "until",
+       "by",
+       "on",
+       "within"
+      ],
+      "a": 1,
+      "skill": "grammar",
+      "explain": "by + mốc thời gian = hạn chót (trước/không muộn hơn). until = kéo dài liên tục đến mốc đó, không hợp với \"have … ready\"."
+     },
+     {
+      "q": "Average response time dropped ------- 320 ms to 140 ms after the migration.",
+      "o": [
+       "at",
+       "by",
+       "from",
+       "over"
+      ],
+      "a": 2,
+      "skill": "grammar",
+      "explain": "Cặp from … to … diễn tả thay đổi từ mức A sang mức B. \"by\" dùng cho mức chênh (dropped by 180 ms)."
+     },
+     {
+      "q": "If both fixes ------- by Wednesday, we can still hit the Friday deadline.",
+      "o": [
+       "merge",
+       "are merged",
+       "will be merged",
+       "have merging"
+      ],
+      "a": 1,
+      "skill": "grammar",
+      "explain": "Điều kiện loại 1: mệnh đề if dùng hiện tại đơn (không dùng will). Chủ ngữ là fixes → bị động are merged."
+     },
+     {
+      "q": "Please flag any blockers ------- so that the team can respond quickly.",
+      "o": [
+       "prompt",
+       "promptly",
+       "prompted",
+       "promptness"
+      ],
+      "a": 1,
+      "skill": "vocab",
+      "explain": "Cần trạng từ bổ nghĩa cho động từ flag → promptly. Bẫy: prompt cũng là tính từ/động từ."
+     },
+     {
+      "q": "The analytics team has not yet confirmed ------- the new endpoints will be ready.",
+      "o": [
+       "that",
+       "what",
+       "which",
+       "when"
+      ],
+      "a": 3,
+      "skill": "grammar",
+      "explain": "confirm + when + mệnh đề: xác nhận THỜI ĐIỂM. \"that\" sai nghĩa (xác nhận rằng sẽ xong), \"what/which\" thiếu thành phần."
+     },
+     {
+      "q": "Linh proposed a ------- release so that the dashboard could launch without the two missing charts.",
+      "o": [
+       "phased",
+       "phasing",
+       "phase",
+       "phases"
+      ],
+      "a": 0,
+      "skill": "vocab",
+      "explain": "Collocation cố định: phased release / phased rollout (phát hành theo giai đoạn). Phân từ quá khứ làm tính từ."
+     }
+    ]
+   }
+  },
+  "ja": {
+   "theme": "朝会・進捗報告（リリース前）",
+   "drill": {
+    "title": "文法・語彙 N1 — 進捗報告",
+    "items": [
+     {
+      "q": "仕様変更が相次いでいる（　）、リリース日は変更しない方針だ。",
+      "o": [
+       "にもかかわらず",
+       "からといって",
+       "ばかりに",
+       "とあって"
+      ],
+      "a": 0,
+      "skill": "文法",
+      "explain": "にもかかわらず = mặc dù (vế sau trái với dự đoán). からといって thường đi với vế phủ định (〜わけではない). ばかりに = chỉ vì… mà (kết quả xấu). とあって = vì là (tình huống đặc biệt)."
+     },
+     {
+      "q": "本番環境で障害が発生した以上、原因が判明する（　）、デプロイは停止します。",
+      "o": [
+       "までもなく",
+       "までは",
+       "ものの",
+       "かたわら"
+      ],
+      "a": 1,
+      "skill": "文法",
+      "explain": "〜までは = cho đến khi. までもなく = không cần đến mức; ものの = tuy… nhưng; かたわら = bên cạnh việc chính còn làm việc khác."
+     },
+     {
+      "q": "顧客からの強い要望（　）、当初の予定を前倒しせざるを得なかった。",
+      "o": [
+       "をよそに",
+       "をもって",
+       "にひきかえ",
+       "を受けて"
+      ],
+      "a": 3,
+      "skill": "文法",
+      "explain": "〜を受けて = trước/đáp lại (yêu cầu, tình hình). をよそに = phớt lờ, bất chấp; をもって = bằng/tại thời điểm; にひきかえ = trái ngược với."
+     },
+     {
+      "q": "テストが不十分なままリリースすれば、重大な障害を招き（　）。",
+      "o": [
+       "かねる",
+       "かねない",
+       "がたい",
+       "っこない"
+      ],
+      "a": 1,
+      "skill": "文法",
+      "explain": "〜かねない = có thể dẫn đến (điều xấu). Bẫy: 〜かねる nghĩa ngược lại — khó/không thể làm (dùng từ chối lịch sự: 対応いたしかねます)."
+     },
+     {
+      "q": "作業が「捗らない」原因を分析する。（「」の読み方）",
+      "o": [
+       "はばからない",
+       "とどこおらない",
+       "はかどらない",
+       "まかなわない"
+      ],
+      "a": 2,
+      "skill": "語彙",
+      "explain": "捗る = はかどる (công việc trôi chảy). 進捗 (しんちょく) dùng chung chữ 捗. Bẫy: 滞る = とどこおる (bị ứ đọng) — nghĩa gần nhưng là chữ khác."
+     },
+     {
+      "q": "先方との認識に（　）があったため、仕様を再確認した。",
+      "o": [
+       "矛盾",
+       "齟齬",
+       "摩擦",
+       "支障"
+      ],
+      "a": 1,
+      "skill": "語彙",
+      "explain": "認識に齟齬（そご）がある = có sự lệch/không khớp về cách hiểu — collocation rất hay dùng trong công việc. 矛盾 = mâu thuẫn logic; 摩擦 = xích mích; 支障 = trở ngại."
+     }
+    ]
+   },
+   "listening": {
+    "script": "おはようございます。朝会を始める前に、モバイルアプリのリリースについて共有します。当初は今週金曜日にストアへ申請する予定でしたが、昨日の結合テストで、決済画面に重大な不具合が二件見つかりました。一件目はすでにグエンさんが対応中で、本日の午後三時までに修正版をレビューに出せる見込みです。二件目はAPIの仕様に関わるため、バックエンドチームの判断が必要です。十一時から先方を交えて打ち合わせを行います。水曜日中に両方の修正が完了すれば、金曜日の申請に間に合います。間に合わない場合は、申請を来週の火曜日に延期し、お客様には私から事前にご連絡します。本日の報告は一人一分以内でお願いします。",
+    "script_tr": "Good morning. Before we start the standup, I'd like to share an update on the mobile app release. We originally planned to submit it to the store this Friday, but yesterday's integration test found two critical bugs on the payment screen. Nguyen is already working on the first one and expects to have a fix ready for review by 3 p.m. today. The second one involves the API specification, so we need a decision from the backend team. We'll have a meeting with the client starting at eleven. If both fixes are completed by Wednesday, we'll make the Friday submission. If not, we'll postpone the submission to next Tuesday, and I'll contact the client in advance. Please keep today's updates to one minute each.",
+    "dictation": [
+     "一件目はすでにグエンさんが対応中で、本日の午後三時までに修正版をレビューに出せる見込みです。",
+     "十一時から先方を交えて打ち合わせを行います。",
+     "水曜日中に両方の修正が完了すれば、金曜日の申請に間に合います。"
+    ],
+    "questions": [
+     {
+      "q": "この話の主な目的は何ですか。",
+      "q_tr": "What is the main purpose of this talk?",
+      "o": [
+       "新しいメンバーを紹介すること",
+       "リリース日程への影響を共有すること",
+       "朝会の進め方を変更すること",
+       "お客様からの苦情を報告すること"
+      ],
+      "o_tr": [
+       "To introduce a new member",
+       "To share the impact on the release schedule",
+       "To change how standups are run",
+       "To report a customer complaint"
+      ],
+      "a": 1,
+      "explain": "Cả bài xoay quanh 2 bug có thể làm dời ngày申請 thứ Sáu. Câu cuối về giới hạn 1 phút chỉ là phụ."
+     },
+     {
+      "q": "打ち合わせは何時から行われますか。",
+      "q_tr": "What time does the meeting start?",
+      "o": [
+       "午前九時",
+       "午前十時",
+       "午前十一時",
+       "午後三時"
+      ],
+      "o_tr": [
+       "9 a.m.",
+       "10 a.m.",
+       "11 a.m.",
+       "3 p.m."
+      ],
+      "a": 2,
+      "explain": "「十一時から先方を交えて打ち合わせを行います」. Bẫy: 午後三時 là hạn đưa bản sửa đi review, không phải giờ họp."
+     },
+     {
+      "q": "水曜日中に修正が終わらなかった場合、話している人は何をすると言っていますか。",
+      "q_tr": "What does the speaker say they will do if the fixes are not finished by Wednesday?",
+      "o": [
+       "お客様に事前に連絡する",
+       "週末に作業を行う",
+       "バックエンドチームに作業を依頼する",
+       "申請を中止する"
+      ],
+      "o_tr": [
+       "Contact the client in advance",
+       "Work over the weekend",
+       "Ask the backend team to do the work",
+       "Cancel the submission"
+      ],
+      "a": 0,
+      "explain": "「申請を来週の火曜日に延期し、お客様には私から事前にご連絡します」. Là 延期 (dời), không phải 中止 (huỷ)."
+     }
+    ]
+   },
+   "reading": {
+    "passages": [
+     {
+      "title": "週次進捗報告：会員管理システム刷新プロジェクト（第51週）",
+      "title_tr": "Weekly progress report: Membership system renewal project (Week 51)",
+      "text": "山本部長\n\nお疲れ様です。会員管理システム刷新プロジェクトの今週の進捗をご報告いたします。\n\n１．完了した作業\n・会員検索APIを新しいサーバーへ移行しました。平均応答時間は320ミリ秒から140ミリ秒に短縮されています。\n・ポイント計算モジュールの単体テストの自動化率は、先週の60％から85％に向上しました。\n\n２．進行中の作業\n・管理画面の改修は約70％完了しております。ただし、ご依頼いただいたグラフのうち2点については、分析チームから提供される予定のデータがまだ揃っていないため、当初の予定よりやや遅れております。\n\n３．リスク・課題\n・12月24日から26日まで、定期メンテナンスのため検証環境が使用できません。検証環境を必要とするテストは、それまでに完了させる必要があります。\n・分析チームからは、新しいデータ連携の完了時期について、いまだ明確な回答が得られておりません。1月8日の時点で連携が完了していない場合は、該当の2点を除いた形で管理画面を先行リリースし、残りは次回のリリースで追加することをご提案いたします。\n\n４．来週の予定\n・管理画面の残りの画面を完成させる。\n・会員検索APIの負荷テストに着手する。\n\nつきましては、上記の段階的リリース案で差し支えないか、水曜日までにご判断いただけますと幸いです。必要であれば、30分ほどお打ち合わせのお時間を頂戴できればと存じます。\n\nよろしくお願いいたします。\nグエン",
+      "text_tr": "Mr. Yamamoto,\n\nThank you for your hard work. Here is this week's progress on the membership system renewal project.\n\n1. Completed\n- The member search API was migrated to the new server. Average response time dropped from 320 ms to 140 ms.\n- Unit test automation for the points calculation module rose from 60% last week to 85%.\n\n2. In progress\n- The admin screen update is about 70% complete. However, two of the requested charts need data from the analytics team that is not yet available, so we are slightly behind the original schedule.\n\n3. Risks and issues\n- The staging environment will be unavailable from December 24 to 26 for scheduled maintenance. Any tests that require it must be completed before then.\n- The analytics team has still not given a clear answer on when the new data integration will be finished. If it is not completed by January 8, we propose releasing the admin screen first without those two charts and adding them in the next release.\n\n4. Next week\n- Finish the remaining admin screens.\n- Start load testing the member search API.\n\nCould you let us know by Wednesday whether the phased release plan above is acceptable? If needed, I would be grateful for about 30 minutes of your time for a meeting.\n\nBest regards,\nNguyen"
+     }
+    ],
+    "questions": [
+     {
+      "q": "管理画面の改修が遅れている理由は何か。",
+      "q_tr": "Why is the admin screen update behind schedule?",
+      "o": [
+       "検証環境がメンテナンス中だから",
+       "他のチームからのデータが揃っていないから",
+       "単体テストが失敗しているから",
+       "担当者が不在だから"
+      ],
+      "o_tr": [
+       "The staging environment is under maintenance",
+       "Data from another team is not yet available",
+       "Unit tests are failing",
+       "The person in charge is absent"
+      ],
+      "a": 1,
+      "explain": "「分析チームから提供される予定のデータがまだ揃っていないため…遅れております」. Bẫy: bảo trì môi trường検証 là rủi ro tương lai, không phải lý do chậm."
+     },
+     {
+      "q": "「差し支えない」の意味に最も近いものはどれか。",
+      "q_tr": "Which is closest in meaning to 「差し支えない」?",
+      "o": [
+       "問題がない",
+       "関係がない",
+       "時間がない",
+       "必要がない"
+      ],
+      "o_tr": [
+       "There is no problem",
+       "It is unrelated",
+       "There is no time",
+       "It is unnecessary"
+      ],
+      "a": 0,
+      "explain": "差し支えない = không có trở ngại / không vấn đề gì (lịch sự hơn 問題ない). Hay dùng: 差し支えなければ = nếu không phiền."
+     },
+     {
+      "q": "本文の内容と合っていないものはどれか。",
+      "q_tr": "Which statement does NOT match the text?",
+      "o": [
+       "検索APIの応答時間は以前の半分以下になった",
+       "検証環境は年末に3日間使えなくなる",
+       "データ連携の完了時期はすでに決まっている",
+       "グエンさんは部長に判断を求めている"
+      ],
+      "o_tr": [
+       "The search API response time is now less than half of before",
+       "The staging environment will be unavailable for three days at year-end",
+       "The completion date of the data integration has already been decided",
+       "Nguyen is asking the manager for a decision"
+      ],
+      "a": 2,
+      "explain": "Câu NOT. Bài viết 「いまだ明確な回答が得られておりません」→ chưa quyết. 140ms < 320ms÷2 = 160ms nên phương án 1 đúng với bài."
+     },
+     {
+      "q": "グエンさんが部長に依頼していることは何か。",
+      "q_tr": "What is Nguyen asking the manager to do?",
+      "o": [
+       "分析チームに連絡すること",
+       "負荷テストに参加すること",
+       "締め切りを延ばすこと",
+       "段階的リリース案について判断すること"
+      ],
+      "o_tr": [
+       "Contact the analytics team",
+       "Join the load testing",
+       "Extend the deadline",
+       "Decide on the phased release plan"
+      ],
+      "a": 3,
+      "explain": "「段階的リリース案で差し支えないか、水曜日までにご判断いただけますと幸いです」. 〜いただけますと幸いです = mẫu nhờ vả lịch sự."
+     }
+    ]
+   },
+   "speaking": {
+    "shadow": [
+     {
+      "t": "昨日は決済画面の不具合調査を対応いたしました。",
+      "tr": "Yesterday I worked on investigating the bug on the payment screen."
+     },
+     {
+      "t": "本日は修正の実装と単体テストを進める予定です。",
+      "tr": "Today I plan to implement the fix and work on unit tests."
+     },
+     {
+      "t": "検証環境の件で一点ご相談させていただけますでしょうか。",
+      "tr": "Could I consult you on one matter regarding the staging environment?"
+     }
+    ],
+    "prompt": "朝会で1分間、自分の実際の仕事について報告してください：昨日やったこと・今日の予定・課題（相談したいこと）。最後に進捗の見通し（予定通り／やや遅れ）を一言。謙譲語を使うこと。",
+    "template": "おはようございます。昨日は〜を対応いたしました。／本日は〜を進める予定です。／課題としては〜がございまして、〜についてご相談させていただけますでしょうか。／全体としては予定通り（やや遅れ気味）です。",
+    "rubric": [
+     "3点（昨日・今日・課題）が揃っている",
+     "謙譲語（いたしました・させていただく）を正しく使えた",
+     "結論から先に話した",
+     "進捗の見通しを一言で伝えた",
+     "「えーと」「あの」が多すぎない"
+    ]
+   },
+   "writing": {
+    "prompt": "部長宛ての週次進捗報告メールを書いてください（250〜350字）。実際の（または想定の）プロジェクトで：完了／進行中／リスク／水曜日までに判断してほしいこと1点。",
+    "min": 250,
+    "max": 350,
+    "unit": "chars",
+    "checklist": [
+     "件名がある（【週次報告】〜）",
+     "宛名＋「お疲れ様です」で始めている",
+     "完了・進行中・リスクを分けて書いた",
+     "数字（％・日付）を入れた",
+     "依頼に期限を付け、クッション言葉（恐れ入りますが等）を使った",
+     "結び（よろしくお願いいたします）がある"
+    ]
+   },
+   "bilingual": {
+    "dir": "JA → EN",
+    "items": [
+     {
+      "src": "分析チームからのデータが揃っていないため、当初の予定よりやや遅れております。",
+      "ref": "We are slightly behind the original schedule because we are still waiting on data from the analytics team."
+     },
+     {
+      "src": "水曜日中に両方の修正が完了すれば、金曜日の申請に間に合います。",
+      "ref": "If both fixes are completed by Wednesday, we can still make the Friday submission."
+     },
+     {
+      "src": "上記の段階的リリース案で差し支えないか、水曜日までにご判断いただけますと幸いです。",
+      "ref": "I would appreciate it if you could let me know by Wednesday whether the phased release plan above is acceptable."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "en": "discrepancy",
+     "ipa": "/dɪˈskrepənsi/",
+     "ja": "齟齬",
+     "ja_read": "そご",
+     "vi": "sự lệch, không khớp (về cách hiểu)",
+     "ex_en": "There was a discrepancy between our understanding and the client's.",
+     "ex_ja": "先方との認識に齟齬がありました。"
+    },
+    {
+     "en": "progress smoothly",
+     "ipa": "/ˈprɑːɡres ˈsmuːðli/",
+     "ja": "捗る",
+     "ja_read": "はかどる",
+     "vi": "(công việc) trôi chảy, tiến triển tốt",
+     "ex_en": "The work isn't progressing as smoothly as planned.",
+     "ex_ja": "作業が予定通りに捗っていません。"
+    },
+    {
+     "en": "could lead to (something bad)",
+     "ipa": "/kʊd liːd tuː/",
+     "ja": "〜しかねない",
+     "ja_read": "〜しかねない",
+     "vi": "có thể dẫn đến (điều xấu)",
+     "ex_en": "Releasing without enough testing could lead to a serious outage.",
+     "ex_ja": "十分なテストなしでリリースすれば、重大な障害を招きかねない。"
+    },
+    {
+     "en": "in response to",
+     "ipa": "/ɪn rɪˈspɑːns tuː/",
+     "ja": "〜を受けて",
+     "ja_read": "〜をうけて",
+     "vi": "trước (tình hình), đáp lại (yêu cầu)",
+     "ex_en": "In response to the client's request, we changed the plan.",
+     "ex_ja": "顧客の要望を受けて、計画を変更しました。"
+    },
+    {
+     "en": "move up (a schedule)",
+     "ipa": "/muːv ʌp/",
+     "ja": "前倒しする",
+     "ja_read": "まえだおしする",
+     "vi": "đẩy sớm lên (lịch)",
+     "ex_en": "We had to move up the release by a week.",
+     "ex_ja": "リリースを1週間前倒ししなければなりませんでした。"
+    },
+    {
+     "en": "the other party (client side)",
+     "ipa": "/ði ˈʌðər ˈpɑːrti/",
+     "ja": "先方",
+     "ja_read": "せんぽう",
+     "vi": "phía bên kia (khách hàng, đối tác)",
+     "ex_en": "We'll have a meeting with the client at eleven.",
+     "ex_ja": "十一時から先方を交えて打ち合わせを行います。"
+    },
+    {
+     "en": "acceptable / no problem",
+     "ipa": "/əkˈseptəbl/",
+     "ja": "差し支えない",
+     "ja_read": "さしつかえない",
+     "vi": "không vấn đề gì, được phép (lịch sự)",
+     "ex_en": "Please let me know whether this plan is acceptable.",
+     "ex_ja": "この案で差し支えないか、ご確認ください。"
+    },
+    {
+     "en": "despite",
+     "ipa": "/dɪˈspaɪt/",
+     "ja": "〜にもかかわらず",
+     "ja_read": "〜にもかかわらず",
+     "vi": "mặc dù",
+     "ex_en": "Despite repeated spec changes, the release date will not change.",
+     "ex_ja": "仕様変更が相次いでいるにもかかわらず、リリース日は変更しない。"
+    }
+   ]
+  }
+ }
+}

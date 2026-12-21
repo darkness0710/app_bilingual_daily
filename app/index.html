@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilingual Daily</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="appbar">
+  <div class="wrap top">
+    <div class="brand"><span class="logo">BD</span><span>Bilingual Daily<small>English · 日本語</small></span></div>
+    <nav id="tabs" class="tabs">
+      <button data-act="tab" data-arg="today" data-t="today" class="on">Hôm nay</button>
+      <button data-act="tab" data-arg="test" data-t="test">Kiểm tra</button>
+      <button data-act="tab" data-arg="progress" data-t="progress">Tiến độ</button>
+      <button data-act="tab" data-arg="cards" data-t="cards">Kho thẻ</button>
+    </nav>
+    <span class="spacer"></span>
+    <select id="dateSel" class="select" title="Chọn bài theo ngày"></select>
+    <span class="streak" id="streak" title="Số ngày liên tiếp hoàn thành ≥ 3 phần"></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="view-today">
+    <div class="grid">
+      <aside class="card side" id="side"></aside>
+      <article class="card panel" id="panel"></article>
+    </div>
+  </section>
+  <section id="view-other" class="hidden"></section>
+</main>
+
+<aside class="dock" id="dock" aria-label="Điều khiển nhanh">
+  <button class="en" data-act="lang" data-arg="en" data-lang="en" title="Tiếng Anh (Ctrl + `)">EN<small>English</small></button>
+  <button class="ja" data-act="lang" data-arg="ja" data-lang="ja" title="Tiếng Nhật (Ctrl + `)">JA<small>日本語</small></button>
+  <hr>
+  <button id="trBtn" data-act="toggleTr" title="Bật/tắt bản dịch (T)">⇄<small>Dịch</small></button>
+  <hr>
+  <button data-act="move" data-arg="-1" title="Phần trước ([)">↑<small>Trước</small></button>
+  <button data-act="move" data-arg="1" title="Phần sau (])">↓<small>Sau</small></button>
+</aside>
+
+<script>
+  // Mở trực tiếp file:/// thì trình duyệt chặn module → hiện hướng dẫn thay vì trang trống
+  if (location.protocol === "file:") {
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelector("main").innerHTML =
+        '<div class="card" style="max-width:640px;margin:40px auto;text-align:center">' +
+        '<div style="font-size:40px">🚀</div><h2>Hãy mở app qua server</h2>' +
+        '<p>App cần server local để lưu tiến độ. Làm 1 trong 2 cách:</p>' +
+        '<p><b>Bấm đúp <code>hoc.bat</code></b> trong thư mục dự án<br>hoặc chạy <code>./hoc.sh</code> / <code>python server.py</code></p>' +
+        '<p>Trình duyệt sẽ tự mở <a href="http://localhost:8765/app/">http://localhost:8765/app/</a></p></div>';
+      document.getElementById("dock").style.display = "none";
+    });
+  }
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

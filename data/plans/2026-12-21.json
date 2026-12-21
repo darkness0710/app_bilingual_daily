@@ -1,0 +1,181 @@
+{
+ "week_start": "2026-12-21",
+ "story": "Tuần cuối năm của Project Atlas: team của Nguyen (Hà Nội) làm hệ thống quản lý hội viên + app mobile cho một công ty bán lẻ Nhật. Bản phát hành trước Tết gặp lỗi thanh toán, khách hàng đổi yêu cầu, rồi xảy ra sự cố production — cả tuần xoay quanh việc báo cáo, góp ý, xác nhận, xử lý và thương lượng.",
+ "goals": [
+  "Luyện đề (drill) ≥ 75% cả EN và JA",
+  "Viết được email báo cáo / xin lỗi / xác nhận đủ cấu trúc (mở đầu – nội dung – đề nghị có hạn – kết)",
+  "Nói 60 giây không ngắt quãng dài, dùng đúng 謙譲語 khi báo cáo",
+  "Thuộc khoảng 40 thẻ từ mới của tuần (ôn đều mỗi ngày)"
+ ],
+ "days": [
+  {
+   "date": "2026-12-21",
+   "theme": "Standup & báo cáo tiến độ",
+   "scenario": "Họp sáng: 2 lỗi nghiêm trọng ở màn thanh toán đe doạ ngày nộp store thứ Sáu; Nguyen gửi báo cáo tuần cho quản lý và đề xuất phát hành theo giai đoạn.",
+   "status": "done",
+   "en": {
+    "focus": "TOEIC Part 3/4 (họp), Part 5 giới từ – thì – từ loại",
+    "grammar": ["giới từ chỉ thời hạn & mức thay đổi: by / from … to", "If + hiện tại (bị động) chỉ tương lai", "trạng từ bổ nghĩa động từ (promptly)", "mệnh đề danh từ when / whether"],
+    "vocab": "behind schedule, hit the deadline, flag (an issue), blocker, phased release, follow-up release",
+    "listen": "Trưởng nhóm thông báo đầu buổi standup về 2 lỗi thanh toán và kế hoạch nộp store",
+    "read": "Weekly progress report — Project Atlas (Week 51), 1 đoạn",
+    "speak": "Báo cáo standup 60 giây: hôm qua / hôm nay / vướng mắc",
+    "write": "Email báo cáo tiến độ tuần cho quản lý, 120–150 từ"
+   },
+   "ja": {
+    "focus": "朝会・進捗報告・報連相; 謙譲語; 文法 N1 nhóm thời điểm/điều kiện",
+    "grammar": ["〜にもかかわらず", "〜までは", "〜を受けて", "〜かねない"],
+    "vocab": "齟齬, 捗る, 前倒し, 先方, 差し支えない, 〜を受けて",
+    "listen": "リーダーが朝会の冒頭でリリース延期の可能性を共有",
+    "read": "部長宛ての週次進捗報告メール（会員管理システム刷新）",
+    "speak": "朝会で1分報告（昨日・今日・課題）、謙譲語で",
+    "write": "部長宛て週次進捗報告メール 250–350字"
+   },
+   "review": ""
+  },
+  {
+   "date": "2026-12-22",
+   "theme": "Code review & góp ý",
+   "scenario": "Bản sửa lỗi thanh toán của Mai được đưa lên review; Nguyen phải góp ý mà không làm Mai mất tinh thần, đồng thời phản hồi một góp ý mình không đồng ý từ tech lead phía Nhật.",
+   "en": {
+    "focus": "Văn phong lịch sự khi góp ý; Part 5 giới từ & liên từ",
+    "grammar": ["liên từ nhượng bộ: although / despite / even though", "liên từ điều kiện: unless / provided that / in case", "subjunctive: suggest / recommend that + V nguyên mẫu", "đại từ quan hệ whose / which (non-defining)"],
+    "vocab": "nitpick, readability, edge case, redundant, address a comment, out of scope for this PR, follow-up ticket, LGTM",
+    "listen": "Voicemail của tech lead giải thích quy tắc review mới (2 approval, giới hạn kích thước PR)",
+    "read": "Tài liệu nội bộ \"Code Review Guidelines\" (Part 7, 1 đoạn) có câu hỏi NOT",
+    "speak": "Góp ý code cho đồng nghiệp 60 giây: khen 1 điểm → 2 đề xuất → hỏi ý kiến",
+    "write": "Trả lời comment review: lịch sự phản đối một góp ý, đề xuất làm ở ticket sau, 120–150 từ"
+   },
+   "ja": {
+    "focus": "クッション言葉・依頼表現（指摘を柔らかく）; 語彙 漢語 IT",
+    "grammar": ["〜とはいえ", "〜ないまでも", "〜ともなると", "〜てもらえると助かります / 〜ていただけますでしょうか"],
+    "vocab": "可読性, 冗長, 指摘, 修正漏れ, 改修, 妥当, 懸念, 見送る",
+    "listen": "先輩エンジニアが新人向けにレビューの方針を説明",
+    "read": "社内文書「コードレビューの心得」（説明文）＋筆者の意図を問う質問",
+    "speak": "後輩のコードに1分で改善提案（良い点 → 指摘 → 依頼）",
+    "write": "レビュー指摘への返信：一部は対応、一部は別チケットで対応したいと丁寧に伝える 250–350字"
+   },
+   "review": "Từ vựng thứ Hai: behind schedule, 齟齬, 〜かねない"
+  },
+  {
+   "date": "2026-12-23",
+   "theme": "Xác nhận spec, hỏi đáp & ước lượng",
+   "scenario": "Khách hàng gửi yêu cầu thêm tính năng tích điểm khi thanh toán; Nguyen phải hỏi lại cho rõ phạm vi và đưa ra ước lượng sơ bộ trước khi cam kết.",
+   "en": {
+    "focus": "Hỏi lại / xin xác nhận; Part 6 điền câu & từ nối",
+    "grammar": ["câu hỏi gián tiếp: Could you tell me what / whether …", "Would you mind + V-ing", "lượng từ: each / every / either / neither", "từ nối Part 6: therefore / otherwise / in the meantime"],
+    "vocab": "clarify, scope creep, ballpark figure, assumption, out of scope, contingency, sign off on, man-day",
+    "listen": "Voicemail của khách hàng mô tả yêu cầu thay đổi (nhiều con số, mốc ngày)",
+    "read": "Email yêu cầu thay đổi spec + đoạn trích spec (Part 6: 4 chỗ trống trong email)",
+    "speak": "Gọi khách 60 giây: tóm tắt yêu cầu → hỏi lại 2 điểm chưa rõ → hẹn ngày gửi ước lượng",
+    "write": "Email xin xác nhận 3 câu hỏi + ước lượng sơ bộ có giả định, 120–150 từ"
+   },
+   "ja": {
+    "focus": "仕様確認・質問・見積もり; 文法 N1 nhóm nhượng bộ/nguyên nhân",
+    "grammar": ["〜ばこそ", "〜とあって", "〜ものを", "〜であれ〜であれ"],
+    "vocab": "工数, 概算, 前提条件, 範囲外, 認識合わせ, 追加費用, 確約, 精査",
+    "listen": "PMが顧客からの追加要望と見積もりの進め方を説明",
+    "read": "顧客からの仕様変更依頼メール＋こちらの確認事項（情報検索）",
+    "speak": "1分で確認の電話：要望の復唱 → 不明点2つの質問 → 見積もり提出日の提示",
+    "write": "仕様確認メール：質問3点＋概算見積もり（前提条件つき）250–350字"
+   },
+   "review": "subjunctive (suggest that + V), 〜とはいえ"
+  },
+  {
+   "date": "2026-12-24",
+   "theme": "Sự cố & postmortem",
+   "scenario": "Đêm 23/12 cổng thanh toán bị gián đoạn 47 phút do sai cấu hình khi deploy; hôm nay team viết báo cáo sự cố và họp postmortem không đổ lỗi.",
+   "en": {
+    "focus": "TOEIC Part 4 + Part 7 hai đoạn có bấm giờ",
+    "grammar": ["quá khứ hoàn thành trong dòng thời gian sự cố", "bị động với động từ khuyết thiếu: should have been + V3", "causative: have / get something done", "mệnh đề rút gọn V-ing / V3"],
+    "vocab": "degrade, failover, timeline, blast radius, action item, misconfiguration, alerting threshold, post-incident review",
+    "listen": "Part 4: SRE lead tóm tắt sự cố trong cuộc họp toàn công ty",
+    "read": "Part 7 hai đoạn: báo cáo sự cố + bảng timeline; có câu phải ghép thông tin 2 đoạn",
+    "speak": "Giải thích sự cố cho quản lý không chuyên 60 giây: chuyện gì → ảnh hưởng → đã làm gì → phòng ngừa",
+    "write": "Tóm tắt postmortem (summary, root cause, action items), 120–150 từ"
+   },
+   "ja": {
+    "focus": "障害報告・再発防止策; 読解 論説文 ngắn",
+    "grammar": ["〜を余儀なくされる", "〜に至っては", "〜をおいて（ほかにない）", "〜ずにはおかない"],
+    "vocab": "暫定対応, 恒久対策, 起因する, 影響範囲, 事象, 経緯, 周知, 形骸化",
+    "listen": "インフラ担当が障害の経緯を社内向けに報告",
+    "read": "論説文（である体）「失敗を責めない文化は甘えか」＋筆者の主張を問う質問",
+    "speak": "1分で障害報告（事象 → 影響 → 原因 → 対応 → 再発防止）",
+    "write": "障害報告書の本文：経緯・原因・暫定対応・恒久対策 250–350字"
+   },
+   "review": "quá khứ hoàn thành, 〜かねない"
+  },
+  {
+   "date": "2026-12-25",
+   "theme": "Email khách hàng & xin lỗi",
+   "scenario": "Sự cố khiến khoảng 1.200 đơn hàng bị trừ tiền hai lần; Nguyen soạn email xin lỗi khách hàng doanh nghiệp, giải thích hướng hoàn tiền và đề nghị bồi thường.",
+   "en": {
+    "focus": "Part 7 email; Part 5 bị động & mệnh đề quan hệ",
+    "grammar": ["đảo ngữ trang trọng: Should you have any questions …", "bị động tiếp diễn / hoàn thành: is being / has been + V3", "whereby / in which (mệnh đề quan hệ trang trọng)", "cụm danh từ hoá: the refund of / the reprocessing of"],
+    "vocab": "inconvenience, rectify, reimburse, goodwill gesture, retroactively, sincerely regret, duplicate charge, reassure",
+    "listen": "Thông báo thoại gửi khách hàng về lỗi trừ tiền hai lần và lịch hoàn tiền",
+    "read": "Part 7: email xin lỗi của công ty + câu hỏi suy luận về giọng điệu / mục đích",
+    "speak": "Gọi điện xin lỗi khách hàng 60 giây: xin lỗi → nguyên nhân ngắn → biện pháp → cam kết",
+    "write": "Email xin lỗi khách hàng: xin lỗi – giải thích – hoàn tiền – phòng ngừa – kết, 120–150 từ"
+   },
+   "ja": {
+    "focus": "お詫びメール; 尊敬語・謙譲語 trong email",
+    "grammar": ["〜所存です", "〜を禁じ得ない", "〜次第でございます", "〜に堪えない"],
+    "vocab": "多大なるご迷惑, 陳謝, 善処, 早急に, 返金, 重複決済, 再発防止に努める, 何卒",
+    "listen": "カスタマーサポート責任者が顧客向けのお詫びと返金手順を説明",
+    "read": "お詫びメール（取引先宛て）＋敬語の使い方を問う質問",
+    "speak": "1分で取引先にお詫びの電話（謝罪 → 原因 → 対応 → 今後）",
+    "write": "取引先宛てお詫びメール 250–350字（件名・謝罪・経緯・対応・結び）"
+   },
+   "review": "bị động với modal (thứ Năm), 謙譲語 trong báo cáo"
+  },
+  {
+   "date": "2026-12-26",
+   "theme": "Họp với khách & thương lượng",
+   "scenario": "Họp với khách hàng để chốt bồi thường và lịch cho tính năng tích điểm: khách muốn miễn phí và làm ngay, team đề xuất phương án giữa.",
+   "en": {
+    "focus": "Part 3 (tóm tắt cuộc họp nhiều người); thành ngữ công sở",
+    "grammar": ["câu điều kiện loại 2 trong đề xuất: If we were to …", "câu điều kiện loại 3: had we known …", "so sánh: the more …, the more … / far more than", "as long as / on condition that"],
+    "vocab": "counteroffer, meet halfway, non-negotiable, trade-off, concession, deal-breaker, win-win, bottom line",
+    "listen": "PM tóm tắt cuộc họp thương lượng với khách (ai đề nghị gì, chốt điều gì) — 1 giọng",
+    "read": "Biên bản họp + email đề xuất phương án (Part 7, 1 đoạn dài)",
+    "speak": "Đưa ra phương án thương lượng 60 giây: ghi nhận yêu cầu → đề xuất → điều kiện → lợi ích hai bên",
+    "write": "Email tóm tắt kết quả họp và đề xuất phương án, 120–150 từ"
+   },
+   "ja": {
+    "focus": "会議・交渉の表現; 聴解 統合理解",
+    "grammar": ["〜いかんで / 〜いかんによっては", "〜ならいざしらず", "〜までもない", "〜とあれば"],
+    "vocab": "折衷案, 譲歩, 妥協点, 落としどころ, 持ち帰って検討する, 条件付き, 合意, 先送り",
+    "listen": "統合理解：営業担当が3つの案を説明 → どの案が条件に合うか",
+    "read": "議事録＋提案書の要点（2つの案の比較）",
+    "speak": "1分で折衷案を提案（相手の要望を受け止める → 案 → 条件 → メリット）",
+    "write": "会議後のフォローメール：合意事項と持ち帰り事項を整理 250–350字"
+   },
+   "review": "đảo ngữ Should you…, 〜所存です"
+  },
+  {
+   "date": "2026-12-27",
+   "theme": "Ôn tập tuần + đề mini",
+   "scenario": "Nhìn lại cả tuần Project Atlas: viết bản retrospective cuối năm và đọc bài nghị luận về văn hoá làm việc.",
+   "en": {
+    "focus": "Ôn điểm khó nhất tuần; viết dài; Part 7 nhiều đoạn",
+    "grammar": ["subjunctive: suggest / recommend that + V nguyên mẫu", "đảo ngữ trang trọng: Should you have any questions …", "quá khứ hoàn thành trong dòng thời gian sự cố", "câu điều kiện loại 3: had we known …"],
+    "vocab": "Ôn thẻ của tuần + retrospective, takeaway, in hindsight, going forward",
+    "listen": "Tóm tắt cuối năm của trưởng phòng (dài hơn, 180–200 từ)",
+    "read": "Part 7 ba đoạn: email + lịch + thông báo",
+    "speak": "Nói 90 giây: điều làm tốt / chưa tốt / sẽ thay đổi tuần sau",
+    "write": "Retrospective tuần (Keep – Problem – Try), 250–300 từ"
+   },
+   "ja": {
+    "focus": "Ôn điểm khó nhất tuần; 論説文; viết dài",
+    "grammar": ["〜かねない", "〜ばこそ", "〜を余儀なくされる", "〜いかんで / 〜いかんによっては"],
+    "vocab": "Ôn thẻ của tuần + 振り返り, 教訓, 今後に活かす, 改善点",
+    "listen": "部長の年末あいさつ（やや長め）",
+    "read": "論説文「リモートワークで失われた雑談の価値」（である体、筆者の主張）",
+    "speak": "1分半で今週の振り返り（良かった点・課題・来週の行動）",
+    "write": "意見文「チームの心理的安全性をどう高めるか」500–600字（である体）"
+   },
+   "review": "Mọi lỗi lặp lại trong error-notebook tuần này"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": "2026-12-21-dau-vao",
+  "lang": "en",
+  "title": "Kiểm tra đầu vào — English",
+  "minutes": 20,
+  "note": "Làm liền một mạch trong 20 phút, không tra từ điển; câu nào không chắc thì cứ chọn đáp án bạn nghiêng về nhất.",
+  "sections": [
+    {
+      "name": "Part 5 — Ngữ pháp & từ vựng",
+      "instructions": "Chọn từ hoặc cụm từ phù hợp nhất để điền vào chỗ trống.",
+      "items": [
+        {
+          "q": "Please review the attached contract ------- before signing it.",
+          "o": ["carefully", "careful", "care", "caring"],
+          "a": 0,
+          "skill": "grammar",
+          "level": 1,
+          "explain": "Chỗ trống bổ nghĩa cho động từ 'review' (sau tân ngữ 'the attached contract') nên cần trạng từ: carefully. 'careful' là tính từ, 'care' là danh từ/động từ, 'caring' là tính từ mang nghĩa 'chu đáo với người khác'."
+        },
+        {
+          "q": "The quarterly budget meeting has been moved ------- Thursday afternoon.",
+          "o": ["at", "in", "to", "by"],
+          "a": 2,
+          "skill": "grammar",
+          "level": 1,
+          "explain": "'move something to + thời điểm' = dời sang. 'at' dùng cho giờ cụ thể, 'in the afternoon' cần mạo từ, 'by' nghĩa là 'trước/muộn nhất', không hợp với 'moved'."
+        },
+        {
+          "q": "By the time the new server arrives, the IT department ------- all user data to the cloud.",
+          "o": ["migrates", "will have migrated", "has migrated", "migrated"],
+          "a": 1,
+          "skill": "grammar",
+          "level": 2,
+          "explain": "'By the time + hiện tại đơn' chỉ một mốc trong tương lai → hành động hoàn tất trước mốc đó dùng tương lai hoàn thành: will have migrated. Bẫy: 'has migrated' (hiện tại hoàn thành) không gắn với mốc tương lai."
+        },
+        {
+          "q": "Employees ------- laptops are older than four years are eligible for a free replacement.",
+          "o": ["who", "whose", "whom", "which"],
+          "a": 1,
+          "skill": "grammar",
+          "level": 2,
+          "explain": "Sau chỗ trống là danh từ 'laptops' (laptop của nhân viên) → cần đại từ quan hệ sở hữu 'whose'. 'who/whom/which' không đứng trước danh từ để chỉ sở hữu."
+        },
+        {
+          "q": "------- the software update was tested thoroughly, several users reported login errors.",
+          "o": ["Despite", "Because", "Unless", "Although"],
+          "a": 3,
+          "skill": "grammar",
+          "level": 1,
+          "explain": "Hai vế trái ngược (đã test kỹ nhưng vẫn lỗi) và sau chỗ trống là một mệnh đề đầy đủ → liên từ 'Although'. Bẫy: 'Despite' cũng nghĩa là 'mặc dù' nhưng là giới từ, phải đi với danh từ/V-ing."
+        },
+        {
+          "q": "All visitors must ------- with the safety regulations while on the factory floor.",
+          "o": ["comply", "follow", "obey", "adhere"],
+          "a": 0,
+          "skill": "vocab",
+          "level": 2,
+          "explain": "Collocation 'comply with' = tuân thủ. 'follow' và 'obey' là ngoại động từ, không cần 'with'; 'adhere' đi với 'to' (adhere to the regulations)."
+        },
+        {
+          "q": "Due to ------- demand, the online workshop on cloud security will be offered again next month.",
+          "o": ["exhaustive", "abundant", "dominant", "overwhelming"],
+          "a": 3,
+          "skill": "vocab",
+          "level": 2,
+          "explain": "Collocation cố định 'overwhelming demand' = nhu cầu rất lớn (vượt dự kiến). 'exhaustive' = toàn diện/kỹ lưỡng, 'abundant' dùng cho tài nguyên dồi dào, 'dominant' = chiếm ưu thế — đều không đi với 'demand' trong ngữ cảnh này."
+        },
+        {
+          "q": "------- the vendor fail to deliver the components on schedule, the contract allows us to seek compensation.",
+          "o": ["If", "Should", "Unless", "Were"],
+          "a": 1,
+          "skill": "grammar",
+          "level": 3,
+          "explain": "Đảo ngữ câu điều kiện loại 1: 'Should + S + V nguyên mẫu' = If the vendor fails. 'If' thì động từ phải là 'fails'; 'Were' đảo ngữ cần 'were to fail'; 'Unless' sai nghĩa và cũng cần 'fails'."
+        },
+        {
+          "q": "The CFO stressed that the cost-cutting measures are ------- and will be reviewed again at the end of the fiscal year.",
+          "o": ["proficient", "prolonged", "provincial", "provisional"],
+          "a": 3,
+          "skill": "vocab",
+          "level": 3,
+          "explain": "'provisional' = tạm thời, sẽ được xem lại — khớp với vế 'will be reviewed again'. Bẫy hình thức: 'proficient' (thành thạo), 'prolonged' (kéo dài), 'provincial' (thuộc tỉnh) trông giống nhau nhưng sai nghĩa."
+        },
+        {
+          "q": "The board recommended that the merger agreement ------- by an independent auditor before signing.",
+          "o": ["reviews", "is reviewed", "be reviewed", "was reviewed"],
+          "a": 2,
+          "skill": "grammar",
+          "level": 3,
+          "explain": "Sau động từ đề nghị 'recommend that…' dùng thể giả định: động từ nguyên mẫu không chia → bị động 'be reviewed'. Bẫy: 'is reviewed'/'was reviewed' chia theo thì là lỗi hay gặp."
+        }
+      ]
+    },
+    {
+      "name": "Part 6 — Điền vào đoạn văn",
+      "instructions": "Đọc email và chọn phương án phù hợp nhất cho mỗi chỗ trống [1]–[4].",
+      "passages": [
+        {
+          "title": "Email: Office Renovation",
+          "text": "To: All Staff\nFrom: Daniel Park, Facilities Manager\nSubject: Office Renovation — Temporary Workspace\n\nDear colleagues,\n\nStarting March 3, the fourth floor will be closed for renovation. During this period, members of the Finance and Legal teams will be [1] to the conference rooms on the second floor. We expect the work to take approximately six weeks.\n\nTo make the transition as smooth as possible, please pack your personal belongings by February 28. Boxes and labels are available at the reception desk. [2]\n\nPlease note that the parking garage will remain open; [3], access to the north entrance will be restricted while construction materials are being delivered.\n\nWe apologize for any inconvenience and appreciate your [4] during this period. If you have any questions, please contact me at extension 4120.\n\nBest regards,\nDaniel Park"
+        }
+      ],
+      "items": [
+        {
+          "q": "Chỗ trống [1]",
+          "o": ["relocated", "relocating", "relocation", "relocate"],
+          "a": 0,
+          "skill": "grammar",
+          "level": 1,
+          "explain": "'will be + V3' là bị động tương lai: nhân viên được chuyển chỗ → 'relocated'. 'relocating' (chủ động tiếp diễn) sai nghĩa vì nhân viên không tự di dời cái gì; 'relocation' là danh từ."
+        },
+        {
+          "q": "Chỗ trống [2]",
+          "o": [
+            "The renovation was completed ahead of schedule last year.",
+            "The fourth floor is currently being used for storage.",
+            "Movers will transport them to your temporary desk over the weekend.",
+            "Please return the boxes to your manager once you have finished."
+          ],
+          "a": 2,
+          "skill": "context",
+          "level": 3,
+          "explain": "Câu trước nói đóng gói đồ cá nhân và lấy thùng ở lễ tân → câu tiếp hợp lý là ai sẽ chuyển chúng ('them' = belongings/boxes) đến chỗ ngồi tạm. Câu về việc sửa xong năm ngoái mâu thuẫn thời gian; 'trả thùng cho quản lý' đi ngược logic đóng gói để chuyển."
+        },
+        {
+          "q": "Chỗ trống [3]",
+          "o": ["therefore", "however", "moreover", "otherwise"],
+          "a": 1,
+          "skill": "context",
+          "level": 2,
+          "explain": "Vế trước: bãi đỗ xe vẫn mở (tin tốt); vế sau: lối vào phía bắc bị hạn chế (hạn chế) → quan hệ tương phản: 'however'. 'therefore' (vì vậy), 'moreover' (hơn nữa), 'otherwise' (nếu không thì) sai logic."
+        },
+        {
+          "q": "Chỗ trống [4]",
+          "o": ["patients", "patiently", "patient", "patience"],
+          "a": 3,
+          "skill": "vocab",
+          "level": 1,
+          "explain": "Sau tính từ sở hữu 'your' cần danh từ: 'appreciate your patience' = cảm ơn sự kiên nhẫn. Bẫy phát âm: 'patients' (bệnh nhân) nghe gần giống 'patience'."
+        }
+      ]
+    },
+    {
+      "name": "Part 7 — Đọc nhiều đoạn",
+      "instructions": "Đọc email và bảng giá, rồi trả lời câu hỏi. Một số câu cần kết hợp thông tin từ cả hai đoạn.",
+      "passages": [
+        {
+          "title": "Email",
+          "text": "From: Mina Kovacs <m.kovacs@brightlane.com>\nTo: Ravi Sharma <r.sharma@harborview-events.com>\nDate: April 2\nSubject: Developer Summit — Venue booking\n\nDear Mr. Sharma,\n\nThank you for showing me around Harborview Conference Center last week. After discussing the options with our leadership team, we would like to reserve space for our annual Developer Summit on June 12 and 13.\n\nWe expect around 180 attendees. On the first day, all participants will gather for the keynote session, so we will need a room large enough to seat everyone. On the second day, attendees will split into four parallel workshops of roughly 45 people each.\n\nBecause several sessions involve live coding, reliable high-speed Wi-Fi is essential. We would also like lunch to be served on both days; however, we will arrange our own coffee service through a local vendor we have worked with before.\n\nCould you confirm availability and send a revised quote? If the total exceeds our budget, please let me know whether any discount is available.\n\nBest regards,\nMina Kovacs\nEvent Coordinator, Brightlane Software"
+        },
+        {
+          "title": "Harborview Conference Center — Room Rates (per day)",
+          "text": "Grand Hall — Capacity 250 — $4,800 — Stage and projector included\nBayview Room — Capacity 120 — $2,600 — Can be divided into two rooms of 60\nStudios A–D — Capacity 50 each — $900 each — Whiteboards included\nTerrace Lounge — Capacity 80 — $1,500 — Outdoor; weather dependent\n\n• Standard Wi-Fi is free in all rooms. Premium high-speed Wi-Fi: $300 per room per day.\n• Lunch buffet: $28 per person. Coffee service: $9 per person per session.\n• Early booking: 10% off room rental for reservations confirmed at least 60 days before the event.\n• Outside catering is not permitted, except for beverage services approved in advance by our events team."
+        }
+      ],
+      "items": [
+        {
+          "q": "What is the main purpose of the email?",
+          "o": [
+            "To cancel an existing reservation",
+            "To complain about a recent site visit",
+            "To request availability and a revised quote",
+            "To recommend a local catering vendor"
+          ],
+          "a": 2,
+          "skill": "reading",
+          "level": 1,
+          "explain": "Ý chính nằm ở câu 'Could you confirm availability and send a revised quote?'. Bà Kovacs muốn đặt chỗ, không hủy hay phàn nàn; vendor cà phê chỉ được nhắc đến, không phải mục đích."
+        },
+        {
+          "q": "The word 'reliable' in paragraph 3, line 1, is closest in meaning to",
+          "o": ["dependable", "affordable", "adjustable", "available"],
+          "a": 0,
+          "skill": "reading",
+          "level": 2,
+          "explain": "'reliable Wi-Fi' = Wi-Fi ổn định, đáng tin cậy → 'dependable'. Bẫy: 'available' (có sẵn) cũng liên quan đến Wi-Fi nhưng không cùng nghĩa."
+        },
+        {
+          "q": "What will Brightlane most likely book for June 13?",
+          "o": [
+            "The Bayview Room, divided into two rooms",
+            "The Grand Hall",
+            "Studios A–D",
+            "The Terrace Lounge and the Bayview Room"
+          ],
+          "a": 2,
+          "skill": "inference",
+          "level": 2,
+          "explain": "Kết hợp 2 đoạn: ngày 2 (June 13) chia 4 workshop song song ~45 người/phòng (email) → 4 phòng Studio sức chứa 50 mỗi phòng (bảng giá). Bayview chia đôi chỉ được 2 phòng; Grand Hall là 1 phòng lớn cho keynote ngày 1."
+        },
+        {
+          "q": "If Brightlane confirms the booking on April 10, what will most likely happen?",
+          "o": [
+            "It will receive 10% off the room rental.",
+            "It will receive premium Wi-Fi at no charge.",
+            "It will pay a reduced price for lunch.",
+            "It will not qualify for any discount."
+          ],
+          "a": 0,
+          "skill": "inference",
+          "level": 3,
+          "explain": "Kết hợp 2 đoạn: sự kiện bắt đầu June 12; từ April 10 đến June 12 là 63 ngày (≥ 60) → được giảm 10% tiền thuê phòng theo điều khoản Early booking. Giảm giá chỉ áp dụng cho room rental, không cho Wi-Fi hay bữa trưa."
+        },
+        {
+          "q": "What is NOT mentioned in the email as something Brightlane needs?",
+          "o": [
+            "Lunch on both days",
+            "High-speed internet",
+            "A room that seats all attendees",
+            "A stage for the keynote speaker"
+          ],
+          "a": 3,
+          "skill": "reading",
+          "level": 1,
+          "explain": "Email nhắc bữa trưa cả 2 ngày, Wi-Fi tốc độ cao, phòng đủ chỗ cho mọi người. 'Stage' chỉ xuất hiện trong bảng giá (Grand Hall có sân khấu), email không hề yêu cầu → đáp án NOT."
+        },
+        {
+          "q": "Why will Brightlane most likely need approval from Harborview's events team?",
+          "o": [
+            "Because it will hold live coding sessions",
+            "Because it plans to bring in its own coffee service",
+            "Because it may need more than 250 seats",
+            "Because it wants to hold the keynote outdoors"
+          ],
+          "a": 1,
+          "skill": "inference",
+          "level": 3,
+          "explain": "Kết hợp 2 đoạn: email nói tự thuê vendor cà phê bên ngoài; bảng giá quy định đồ ăn uống bên ngoài bị cấm, trừ dịch vụ đồ uống được events team duyệt trước → cần xin duyệt. 180 người < 250 chỗ; không ai nhắc tổ chức keynote ngoài trời."
+        }
+      ]
+    }
+  ]
+}
