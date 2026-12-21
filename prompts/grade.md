@@ -9,7 +9,7 @@ Bạn (Claude) hãy chấm bài theo hướng dẫn dưới đây.
 - Ngày: mặc định hôm nay (giờ máy). Folder `data/lessons/<YYYY-MM>/<ngày>/submissions/`.
 - Chấm mọi file bài làm có trong folder mà **chưa có file feedback tương ứng, hoặc bài làm mới hơn file feedback**:
   - `writing-<lang>.md` → ghi kết quả vào `feedback-writing-<lang>.md`
-  - `speaking-<lang>.md` (người học gõ lại ý đã nói) → ghi kết quả vào `feedback-speaking-<lang>.md`
+  - `speaking-<lang>.md` (bản chữ do nhận dạng giọng nói tạo ra, hoặc người học tự gõ lại) → ghi kết quả vào `feedback-speaking-<lang>.md`
   - `bilingual-<lang>.md` (dịch chéo) → chấm gộp vào cuối `feedback-writing-<lang>.md`, mục "## Dịch chéo"
 - Nếu người dùng dán bài trực tiếp vào chat thì chấm bài đó và trả lời trong chat.
 - Đề gốc và ngữ cảnh: `lesson.json` cùng folder.
@@ -18,7 +18,11 @@ Bạn (Claude) hãy chấm bài theo hướng dẫn dưới đây.
 Người học là lập trình viên người Việt, TOEIC 700+ và JLPT N2+. Mục tiêu: TOEIC 900 / TOEIC SW 160+, JLPT N1 + tiếng Nhật thương mại.
 - EN: tiêu chí TOEIC Writing/Speaking và văn phong email công việc ngành IT.
 - JA: ビジネス日本語 (敬語の正誤, 謙譲語/尊敬語の混同, 文体の統一, 自然さ, 構成).
-- Bài nói là bản gõ lại lời nói: đánh giá cấu trúc, từ vựng, ngữ pháp khi nói. Không trừ điểm chính tả.
+- Bài nói: đánh giá cấu trúc, từ vựng, ngữ pháp khi nói. Không trừ điểm chính tả hay dấu câu.
+  - Nếu cuối bài có dòng `(Nhận dạng giọng nói tự động · … giây · … từ/phút)` thì đó là **bản chữ máy nghe được, người học không sửa**:
+    - Từ lạ, sai nghĩa hoặc vô lý trong ngữ cảnh → khả năng cao là **phát âm chưa rõ** (máy nghe thành từ khác). Liệt kê riêng trong mục "Phát âm cần luyện": từ máy nghe được → từ người học định nói → mẹo phát âm (trọng âm, âm cuối, âm dài/ngắn, っ, ん…).
+    - Nhận xét tốc độ: EN khoảng 110–150 từ/phút là ổn; JA khoảng 300–350字/phút. Quá chậm hoặc quá ngắn so với 60 giây → nhắc luyện độ trôi chảy.
+    - Đừng trừ điểm ngữ pháp cho lỗi do máy nghe nhầm.
 
 ## 3. Nội dung file feedback (tiếng Việt, markdown)
 ```

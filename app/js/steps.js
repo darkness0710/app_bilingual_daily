@@ -123,14 +123,19 @@ const R = {
     const d = L().speaking;
     return `<h3>① Shadowing — mỗi câu 3 lần</h3>
       ${d.shadow.map((s, i) => `<div class="q row between"><div class="${jc()}">${esc(T(s))}${tr(s.tr)}</div>
-        <span class="row"><button class="play ${S.lang}" data-act="play" data-arg="shadow:${i}">▶</button><label class="note"><input type="checkbox"> ×3</label></span></div>`).join("")}
+        <span class="row"><button class="play ${S.lang}" data-act="play" data-arg="shadow:${i}">▶</button>${SR ? `<button class="play mic" data-act="shadowRec" data-arg="${i}" title="Đọc to, máy chấm từng từ">🎤</button>` : ""}<label class="note"><input type="checkbox"> ×3</label></span></div>
+        <div class="sh-res" id="shRes${i}"></div>`).join("")}
+      ${SR ? `<p class="note">🎤 = đọc to câu đó, máy so với câu mẫu: từ <span class="tok miss">gạch đỏ</span> là máy không nghe ra (thường do phát âm hoặc nuốt âm).${S.lang === "ja" ? " Tiếng Nhật chỉ mang tính tham khảo: máy có thể viết kanji/kana khác câu mẫu." : ""}</p>` : ""}
       <h3>② Nói 60 giây</h3>
       <div class="passage">${esc(d.prompt)}</div>
       <details style="margin:8px 0"><summary>Gợi ý khung câu</summary><div class="note ${jc()}">${esc(d.template)}</div></details>
       <div class="row"><button class="btn pri" id="recBtn" data-act="rec">● Ghi âm (tối đa 60s)</button><span class="timer" id="recT"></span></div>
+      <div id="liveTx" class="live-tx ${jc()} hidden"></div>
       <div id="recBox" style="margin-top:8px"></div>
-      <h3>③ Gõ lại ý bạn đã nói</h3>
-      <textarea id="spTx" class="${jc()}" style="min-height:100px" placeholder="Nghe lại ghi âm rồi gõ lại (không cần chính xác từng chữ)…"></textarea>
+      <h3>③ ${SR ? "Bản chữ máy nghe được" : "Gõ lại ý bạn đã nói"}</h3>
+      ${SR ? `<p class="note">Tự điền khi bạn dừng ghi âm. <b>Đừng sửa lỗi</b>: chỗ máy nghe sai chính là chỗ phát âm chưa rõ, AI sẽ dựa vào đó để chấm. Âm thanh được gửi tới dịch vụ nhận dạng của trình duyệt (Google/Microsoft) — đừng nói thông tin mật.</p>` : ""}
+      <textarea id="spTx" class="${jc()}" style="min-height:100px" placeholder="${SR ? "Bấm ● Ghi âm và nói — chữ sẽ hiện ở đây…" : "Nghe lại ghi âm rồi gõ lại (không cần chính xác từng chữ)…"}"></textarea>
+      <div class="note" id="spStats"></div>
       <div class="note" id="saved-speaking"></div>
       <h3>④ Tự chấm</h3>
       <div class="checklist">${d.rubric.map(r => `<label><input type="checkbox"> ${esc(r)}</label>`).join("")}</div>
@@ -216,9 +221,16 @@ ACT.rec = async () => {
   try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
   catch { return toast("Không dùng được micro. Hãy cho phép trình duyệt truy cập micro.", 5000); }
   const chunks = []; rec = new MediaRecorder(stream);
+  const lang = S.lang, t0 = Date.now(), live = $("#liveTx");
+  const sr = SR ? listen({
+    lang, continuous: true,
+    onText: (fin, interim) => { live.classList.remove("hidden"); live.innerHTML = `${esc(fin)} <span class="muted">${esc(interim)}</span>`; },
+    onEnd: fin => fillTranscript(fin, (Date.now() - t0) / 1000, lang)
+  }) : null;
   rec.ondataavailable = e => chunks.push(e.data);
   rec.onstop = async () => {
     clearInterval(recTimer); stream.getTracks().forEach(t => t.stop());
+    if (sr) sr.stop();
     const blob = new Blob(chunks, { type: rec.mimeType });
     $("#recBtn").textContent = "● Ghi âm lại"; $("#recT").textContent = "";
     $("#recBox").innerHTML = `<div class="row"><audio controls src="${URL.createObjectURL(blob)}"></audio><span class="note">Đang lưu…</span></div>`;
@@ -228,6 +240,63 @@ ACT.rec = async () => {
   rec.start(); $("#recBtn").textContent = "■ Dừng";
   let s = 60; $("#recT").textContent = s + "s";
   recTimer = setInterval(() => { s--; const el = $("#recT"); if (el) el.textContent = s + "s"; if (s <= 0 && rec.state === "recording") rec.stop(); }, 1000);
+};
+
+/* ---------- Nhận dạng giọng nói (Web Speech API có sẵn trong Edge/Chrome) ---------- */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+function listen({ lang, continuous, onText, onEnd }) {
+  const r = new SR(), sep = lang === "ja" ? "" : " ";
+  r.lang = lang === "ja" ? "ja-JP" : "en-US"; r.continuous = continuous; r.interimResults = true;
+  let fin = "", stopped = false, done = false;
+  const end = () => { if (!done) { done = true; onEnd && onEnd(fin.trim()); } };
+  r.onresult = e => {
+    let interim = "";
+    for (let i = e.resultIndex; i < e.results.length; i++) {
+      const t = e.results[i][0].transcript.trim();
+      if (e.results[i].isFinal) fin += (fin ? sep : "") + t; else interim += t;
+    }
+    onText && onText(fin, interim);
+  };
+  r.onerror = e => {
+    const msg = { "not-allowed": "Chưa cho phép micro / nhận dạng giọng nói", "service-not-allowed": "Trình duyệt này không hỗ trợ nhận dạng giọng nói", network: "Nhận dạng giọng nói cần Internet", "language-not-supported": "Trình duyệt chưa hỗ trợ nhận dạng " + r.lang }[e.error];
+    if (msg) { stopped = true; toast(msg, 5000); }
+  };
+  // Chrome tự dừng khi im lặng lâu: nếu đang ghi âm thì bật lại
+  r.onend = () => { if (continuous && !stopped) { try { r.start(); return; } catch { } } end(); };
+  r.start();
+  return { stop() { stopped = true; try { r.stop(); } catch { end(); } } };
+}
+function fillTranscript(text, sec, lang) {
+  const ta = $("#spTx"); if (!ta) return;
+  if (!text) { $("#spStats").textContent = "Máy không nghe được gì — kiểm tra micro hoặc nói to hơn."; return; }
+  const n = lang === "ja" ? text.replace(/\s/g, "").length : text.split(/\s+/).length;
+  const rate = Math.round(n / Math.max(sec, 1) * 60);
+  const goal = lang === "ja" ? "người Nhật nói công việc ≈ 300–350 字/phút" : "TOEIC Speaking ổn ≈ 110–150 từ/phút";
+  const stat = `Nhận dạng giọng nói tự động · ${Math.round(sec)} giây · ${n} ${lang === "ja" ? "字" : "từ"} · ${rate} ${lang === "ja" ? "字" : "từ"}/phút`;
+  ta.value = `${text}\n\n(${stat})`;
+  $("#spStats").innerHTML = `${esc(stat)} <span class="muted">(tham khảo: ${goal})</span>`;
+  saveSub("speaking", L().speaking.prompt, ta.value);
+}
+function markHTML(target, said, lang) {
+  const { marks, score } = lcsMark(tokenize(target, lang), tokenize(said, lang));
+  const shown = lang === "ja" ? tokenize(target, "ja") : tokenize(target, "en");
+  return { score, html: shown.map((w, k) => `<span class="tok ${marks[k] ? "ok" : "miss"}">${esc(w)}</span>`).join(lang === "ja" ? "" : " ") };
+}
+let shBusy = null;
+ACT.shadowRec = i => {
+  if (shBusy) return shBusy.stop();
+  const target = T(L().speaking.shadow[+i]), lang = S.lang, box = $("#shRes" + i);
+  box.innerHTML = `<span class="note">🎙 Đang nghe… đọc to câu trên (bấm 🎤 lần nữa để dừng)</span>`;
+  shBusy = listen({
+    lang, continuous: false,
+    onText: (fin, interim) => { box.innerHTML = `<span class="note">🎙 ${esc(fin + interim)}</span>`; },
+    onEnd: said => {
+      shBusy = null;
+      if (!said) { box.innerHTML = `<span class="note">Máy không nghe được — thử lại, nói to và rõ hơn.</span>`; return; }
+      const m = markHTML(target, said, lang);
+      box.innerHTML = `<b class="${m.score >= 85 ? "ok-text" : ""}">${m.score}%</b> ${m.html}<div class="note">Máy nghe: ${esc(said)}</div>`;
+    }
+  });
 };
 
 /* ---------- Khi chưa có bài ---------- */
