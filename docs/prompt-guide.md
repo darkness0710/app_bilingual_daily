@@ -5,12 +5,12 @@ Dự án có `CLAUDE.md`, nên câu nói gọn bằng tiếng Việt là đủ. 
 
 | Việc | Nói | File hướng dẫn | Lệnh tắt |
 |---|---|---|---|
-| Lập kế hoạch tuần (CN hoặc sáng T2) | `lên kế hoạch tuần` | `prompts/ke-hoach-tuan.md` | `/ke-hoach` |
-| Tạo bài | `tạo bài hôm nay` | `prompts/tao-bai.md` | `/tao-bai` |
-| Chấm bài | `chấm bài hôm nay` | `prompts/cham-bai.md` | `/cham-bai` |
-| Tạo đề kiểm tra | `tạo đề kiểm tra sau 30 ngày` | `prompts/tao-de-kiem-tra.md` | `/kiem-tra` |
+| Lập kế hoạch tuần (CN hoặc sáng T2) | `lên kế hoạch tuần` | `prompts/plan-week.md` | `/plan-week` |
+| Tạo bài | `tạo bài hôm nay` | `prompts/create-lesson.md` | `/create-lesson` |
+| Chấm bài | `chấm bài hôm nay` | `prompts/grade.md` | `/grade` |
+| Tạo đề kiểm tra | `tạo đề kiểm tra sau 30 ngày` | `prompts/create-test.md` | `/create-test` |
 
-Nếu Claude không tự hiểu, nói rõ tên file: `đọc file prompts/tao-bai.md tạo bài học hôm nay`.
+Nếu Claude không tự hiểu, nói rõ tên file: `đọc file prompts/create-lesson.md tạo bài học hôm nay`.
 
 **Nhịp mỗi tuần:** Chủ nhật hoặc sáng thứ Hai nói `lên kế hoạch tuần` để có dàn ý 7 ngày (tình huống, ngữ pháp, từ vựng, dạng bài, không lặp; xem ở tab **Tiến độ**). Mỗi ngày (hoặc tối hôm trước) nói `tạo bài hôm nay`: bài bám đúng kế hoạch, cộng thêm lỗi mới trong sổ lỗi. Không nên tạo sẵn cả 14 bài một lần, vì như vậy bài sau không bám được lỗi của bài trước.
 
@@ -89,8 +89,8 @@ Câu hỏi tiếp theo, cứ nói trong cùng khung chat:
 | Muốn đổi | Sửa file |
 |---|---|
 | Lịch tuần, chủ đề, thời lượng từng phần, chế độ 30/60 | `data/curriculum.json` |
-| Độ dài bài, số câu, độ khó, cách dịch | `prompts/tao-bai.md` |
-| Tiêu chí chấm, format kết quả | `prompts/cham-bai.md` |
-| Format đề kiểm tra | `prompts/tao-de-kiem-tra.md` |
+| Độ dài bài, số câu, độ khó, cách dịch | `prompts/create-lesson.md` |
+| Tiêu chí chấm, format kết quả | `prompts/grade.md` |
+| Format đề kiểm tra | `prompts/create-test.md` |
 
 Sửa bằng tiếng Việt, không cần biết code. Sau khi sửa dữ liệu bài học, chạy `python tools/check.py` để kiểm tra.

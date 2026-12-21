@@ -1,5 +1,5 @@
 {
-  "_note": "Nguồn duy nhất cho lịch học. Ngày nào cũng học song song EN + JA: cùng chủ đề (theme), trọng tâm riêng (en / ja). App (tab Giáo trình) và prompts/tao-bai.md đều đọc file này. Sửa ở đây là đủ.",
+  "_note": "Nguồn duy nhất cho lịch học. Ngày nào cũng học song song EN + JA: cùng chủ đề (theme), trọng tâm riêng (en / ja). App (tab Giáo trình) và prompts/create-lesson.md đều đọc file này. Sửa ở đây là đủ.",
   "week": [
     { "day": "Chủ nhật", "theme": "Ôn tập tuần + đề mini", "en": "Lỗi trong error-notebook; viết dài 250–300 từ; Part 7 nhiều đoạn", "ja": "Lỗi trong error-notebook; viết dài 500–600字; 読解 論説文" },
     { "day": "Thứ 2", "theme": "Standup & báo cáo tiến độ", "en": "TOEIC Part 3 (họp); Part 5 thì & từ loại", "ja": "朝会・進捗報告・報連相; 謙譲語; 文法 N1 nhóm thời điểm/điều kiện" },

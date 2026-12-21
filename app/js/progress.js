@@ -9,7 +9,7 @@ const SEC = { drill: "Luyện đề", listen: "Nghe", read: "Đọc" };
 function planHTML() {
   const p = S.plan;
   if (!p) return `<div class="card"><h2>Kế hoạch tuần ${weekStart()}</h2>
-    <p>Chưa có. Mở Claude Code và nói <code>lên kế hoạch tuần</code> (hoặc gõ <code>/ke-hoach</code>), rồi F5.</p></div>`;
+    <p>Chưa có. Mở Claude Code và nói <code>lên kế hoạch tuần</code> (hoặc gõ <code>/plan-week</code>), rồi F5.</p></div>`;
   const cell = x => x ? `<div class="plan-g">${(x.grammar || []).map(g => `<span class="chip">${esc(g)}</span>`).join("")}</div><div class="note">${esc(x.vocab || "")}</div>` : "";
   const rows = p.days.map(d => `<tr class="${d.date === S.today ? "hl" : ""}">
       <td><b>${esc(S.cur.week[new Date(d.date + "T00:00:00").getDay()].day)}</b><div class="note">${d.date.slice(5)}${d.status === "done" ? " ✔" : ""}</div></td>

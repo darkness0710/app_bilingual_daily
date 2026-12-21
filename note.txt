@@ -1,1 +1,1 @@
-đọc file prompts/tao-bai.md tạo bài học hôm nay
+đọc file prompts/create-lesson.md tạo bài học hôm nay

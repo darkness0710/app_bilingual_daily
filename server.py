@@ -1,6 +1,6 @@
 """Bilingual Daily — server local (chỉ dùng thư viện chuẩn của Python).
 
-Chạy:  python server.py      (hoặc bấm đúp hoc.bat)
+Chạy:  python server.py      (hoặc bấm đúp start.bat)
 - Phục vụ giao diện ở http://localhost:8765/
 - Lưu tiến độ, thẻ từ, bài làm ra file trong data/ (không phụ thuộc trình duyệt,
   và Claude Code đọc được để ra bài / chấm bài).

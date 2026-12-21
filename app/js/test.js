@@ -21,7 +21,7 @@ export function testsTabHTML() {
   return `<div class="card"><h2>Kiểm tra định kỳ</h2>
     <p class="muted">Làm ở <b>ngày 0</b> để biết điểm xuất phát, làm đề song song ở <b>ngày 30</b> để đo tiến bộ theo từng kỹ năng. Không tra cứu, làm đúng giờ.</p>
     ${rows || `<p>Chưa có đề nào.</p>`}
-    <p class="note">Tạo đề mới (ví dụ sau 30 ngày): nói với Claude Code <code>đọc file prompts/tao-de-kiem-tra.md tạo đề kiểm tra sau 30 ngày</code>.</p></div>
+    <p class="note">Tạo đề mới (ví dụ sau 30 ngày): nói với Claude Code <code>đọc file prompts/create-test.md tạo đề kiểm tra sau 30 ngày</code>.</p></div>
     ${compareHTML()}`;
 }
 

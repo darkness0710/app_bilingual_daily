@@ -1,10 +1,10 @@
 # Prompt: lập kế hoạch tuần
 
 > Cách dùng: trong VS Code, nói với Claude Code **"lên kế hoạch tuần"** (hoặc "lên kế hoạch tuần sau", "lên kế hoạch tuần 2026-12-28").
-> Gõ `/ke-hoach` cũng chạy đúng file này. Nên làm vào Chủ nhật hoặc sáng thứ Hai.
+> Gõ `/plan-week` cũng chạy đúng file này. Nên làm vào Chủ nhật hoặc sáng thứ Hai.
 
 Bạn (Claude) hãy lập kế hoạch học 7 ngày (thứ Hai → Chủ nhật) cho cả tiếng Anh và tiếng Nhật.
-Kế hoạch **không phải bài học**: chỉ là dàn ý để mỗi ngày `prompts/tao-bai.md` tạo bài bám theo, cho cả tuần có mạch và không lặp.
+Kế hoạch **không phải bài học**: chỉ là dàn ý để mỗi ngày `prompts/create-lesson.md` tạo bài bám theo, cho cả tuần có mạch và không lặp.
 
 ## 1. Xác định tuần
 - Mặc định là tuần chứa hôm nay (giờ máy, `date +%F`). "tuần sau" là tuần kế tiếp.

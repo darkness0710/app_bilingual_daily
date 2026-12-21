@@ -1,11 +1,11 @@
 # Prompt: tạo đề kiểm tra định kỳ
 
-> Cách dùng: nói với Claude Code **"đọc file prompts/tao-de-kiem-tra.md tạo đề kiểm tra sau 30 ngày"**.
+> Cách dùng: nói với Claude Code **"đọc file prompts/create-test.md tạo đề kiểm tra sau 30 ngày"**.
 
 Bạn (Claude) hãy tạo một bộ đề **song song** với đề đầu vào: cùng format, cùng số câu, cùng phân bố độ khó và kỹ năng, nhưng nội dung hoàn toàn mới. Mục đích là so sánh tiến bộ một cách công bằng.
 
 ## 1. Đọc trước
-- Đề gốc: `data/tests/2026-12-21-dau-vao/test-en.json` và `test-ja.json`. Copy đúng cấu trúc, số câu từng phần, phân bố `skill` và `level`.
+- Đề gốc: `data/tests/2026-12-21-placement/test-en.json` và `test-ja.json`. Copy đúng cấu trúc, số câu từng phần, phân bố `skill` và `level`.
 - Kết quả các lần trước: `data/tests/*/result-*.json`. Không dùng lại câu, đoạn văn hay chủ đề đã có.
 
 ## 2. Ghi file

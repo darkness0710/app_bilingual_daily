@@ -240,7 +240,7 @@ function planPreviewHTML() {
     <li><b>Nghe:</b> ${esc(x.listen || "")}</li><li><b>Đọc:</b> ${esc(x.read || "")}</li><li><b>Nói:</b> ${esc(x.speak || "")}</li><li><b>Viết:</b> ${esc(x.write || "")}</li></ul></div>`;
 }
 export function emptyHTML() {
-  const say = `đọc file prompts/tao-bai.md tạo bài ${LANG_NAME[S.lang]} ngày ${S.viewDate}`;
+  const say = `đọc file prompts/create-lesson.md tạo bài ${LANG_NAME[S.lang]} ngày ${S.viewDate}`;
   return `<div class="empty">
     <div class="empty-icon">📭</div>
     <h2>Chưa có bài ${LANG_NAME[S.lang]} cho ngày ${S.viewDate}</h2>

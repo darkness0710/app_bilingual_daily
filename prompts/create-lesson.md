@@ -1,8 +1,8 @@
 # Prompt: tạo bài học
 
-> Cách dùng: trong VS Code, nói với Claude Code: **"đọc file prompts/tao-bai.md tạo bài học hôm nay"**.
+> Cách dùng: trong VS Code, nói với Claude Code: **"đọc file prompts/create-lesson.md tạo bài học hôm nay"**.
 > Có thể nói thêm yêu cầu, ví dụ "…tạo bài tiếng Nhật ngày mai, chủ đề họp với khách, khó hơn".
-> Gõ `/tao-bai` hoặc bấm đúp `tao-bai.bat` cũng chạy đúng file này.
+> Gõ `/create-lesson` hoặc bấm đúp `create-lesson.bat` cũng chạy đúng file này.
 
 Bạn (Claude) hãy tạo bài học hằng ngày cho app theo hướng dẫn dưới đây.
 
@@ -28,7 +28,7 @@ data/lessons/<YYYY-MM>/<YYYY-MM-DD>/material.md     ← chỉ khi dùng tài li�
 Không cần cập nhật danh sách ngày nào cả: app tự quét các folder.
 
 ## 3. Đọc trước khi viết
-- `data/lessons/2026-12/2026-12-21/lesson.json`: **mẫu định dạng chuẩn**. Mô tả từng trường ở `docs/cau-truc-bai-hoc.md`.
+- `data/lessons/2026-12/2026-12-21/lesson.json`: **mẫu định dạng chuẩn**. Mô tả từng trường ở `docs/lesson-format.md`.
 - **`data/plans/<thứ Hai của tuần>.json`** (nếu có): kế hoạch tuần. **Ưu tiên hơn curriculum**: bài của ngày phải dùng đúng `scenario`, `grammar` (mỗi điểm ít nhất 1 câu drill), `vocab`, dạng `listen`/`read`/`speak`/`write` và ôn `review` ghi cho ngày đó. Giữ mạch `story` của tuần (cùng dự án, cùng nhân vật). Sau khi tạo bài, thêm `"status": "done"` cho ngày đó trong file kế hoạch.
   Nếu chưa có kế hoạch: tạo bài bình thường theo curriculum, và nhắc người dùng một câu "nói `lên kế hoạch tuần` để các bài trong tuần có mạch và không lặp".
 - `data/curriculum.json`: `theme`, `en`, `ja` của ngày.

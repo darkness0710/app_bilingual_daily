@@ -9,7 +9,7 @@ import { progressTabHTML } from "./progress.js";
 
 async function boot() {
   const st = await api.state();
-  if (!st) { document.body.innerHTML = `<p style="padding:40px">Không kết nối được server. Hãy mở app bằng <b>hoc.bat</b> (python server.py).</p>`; return; }
+  if (!st) { document.body.innerHTML = `<p style="padding:40px">Không kết nối được server. Hãy mở app bằng <b>start.bat</b> (python server.py).</p>`; return; }
   S.today = S.viewDate = st.today; S.lessons = st.lessons; S.tests = st.tests;
   S.cur = await api.curriculum();
   S.progress = (await api.progress()) || { days: {} };
